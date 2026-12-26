@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Mon airfryer</title>
+<meta name="claude:search" content="Application de cuisine en français pour le Ninja Foodi FlexDrawer AF500EU : temps et températures d'environ 150 aliments seuls, recettes avec portions ajustables, planificateur deux zones, minuteurs, favoris et liste de courses. Jaune vif et aubergine, avec un panneau de réglage qui imite celui de l'appareil. Aussi : guide de cuisson air fryer, livre de recettes.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffcf33">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<style>
+@font-face{font-family:Figtree;src:url(data:font/woff2;base64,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) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d0f23);--ink:light-dark(#2a1230,#fbeefd);--mut:light-dark(#6d5a72,#c3aecb);--line:light-dark(#e9e1eb,#43294d);--soft:light-dark(#f7f2f8,#2b1833);--band:light-dark(#ffcf33,#4d2159);--bink:light-dark(#2a1230,#fff3d1);--red:light-dark(#cf2525,#ff8371);--btn:#cf2525;--pan:#241b28;--led:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(150px + env(safe-area-inset-bottom,0px))}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,7vw,50px);line-height:1.05;font-weight:800;letter-spacing:-.02em}h2{font-size:24px;line-height:1.15;font-weight:800}h3{font-size:18px;font-weight:700}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;padding:0}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}[hidden]{display:none!important}
+.w{max-width:1240px;margin:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.b{min-height:46px;padding:0 18px;border-radius:23px;background:var(--soft);font-weight:700}.b.go{background:var(--btn);color:#fff}
+.mut{color:var(--mut)}input,select,textarea{width:100%;min-height:46px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);padding:8px 14px;font-size:16px}
+label{display:block;font-weight:600;font-size:15px}label>*{margin-top:4px;font-weight:400}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{background:var(--band);color:var(--bink);overflow:hidden;padding-top:env(safe-area-inset-top,0px)}
+header .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:end;gap:12px;min-height:200px}
+header .t{align-self:center;padding:22px 0}header p{margin-top:8px;font-weight:500;max-width:30ch}
+header svg{display:block;width:100%;max-height:250px;margin-bottom:-6px}
+#inst{margin-top:12px;background:var(--bink);color:var(--band)}
+@media(max-width:560px){header .w{min-height:0;grid-template-columns:minmax(0,1fr)}header .t{padding:20px 0 0}header svg{height:150px}}
+</style>
+<header><div class="w"><div class="t"><h1>Mon airfryer</h1><p>Les bons réglages pour ton Ninja FlexDrawer</p><button class="b" id="inst" hidden>Installer l'application</button></div>
+<svg id="hero" viewBox="0 0 420 200" role="img" aria-label="Tiroir ouvert : frites en zone 1, saumon et brocoli en zone 2"></svg></div></header>
+
+<style>
+#bar{position:sticky;top:0;z-index:5;background:var(--bg);padding-block:12px 0;border-bottom:1px solid var(--line)}
+#bar .r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}#sort{width:auto}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;min-height:44px;padding:0 15px;border-radius:22px;background:var(--soft);font-weight:600;font-size:15px}.chips [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#list h2{margin:26px 0 6px}#list h2:first-child{margin-top:18px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));column-gap:32px}
+.f{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:12px;align-items:center;text-align:left;padding:10px 0;border-bottom:1px solid var(--line);min-height:70px;width:100%}
+.f svg{width:46px;height:46px}.f b{display:block;font-weight:700;line-height:1.25}.f small{font-size:14px;color:var(--mut)}
+.f .v{text-align:right;white-space:nowrap}.f .v b{font-size:19px;font-weight:800;font-variant-numeric:tabular-nums}.f .v small{font-weight:600}
+.rc{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;padding-top:18px}
+.k{text-align:left;border-radius:18px;overflow:hidden;background:var(--soft);display:grid;grid-template-columns:104px minmax(0,1fr);min-height:124px}
+.k .p{display:grid;place-items:center;background:var(--band)}.k .p svg{width:74px;height:74px}.k .d{padding:14px;display:flex;flex-direction:column;justify-content:space-between;gap:8px}.k b{font-size:18px;line-height:1.2;font-weight:700}.k small{font-size:14px;color:var(--mut);font-weight:500}
+.none{padding:36px 0}.none .b{margin-top:12px}
+main section{padding-top:22px}.sec{padding-block:26px;border-bottom:1px solid var(--line)}.sec>p{margin:6px 0 16px;max-width:65ch}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
+.tl{display:grid;gap:10px;margin:18px 0}.tl div.row{position:relative;height:52px;border-radius:12px;background:var(--soft);overflow:hidden}.tl i{position:absolute;inset:0 0 0 auto;background:var(--band);border-radius:12px}.tl span{position:absolute;inset:0;padding:0 14px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:700;font-size:15px}.tl .row span{color:var(--ink)}
+.big{font-size:34px;font-weight:800;line-height:1.1}
+table{border-collapse:collapse;width:100%;max-width:720px}td{padding:10px 0;border-bottom:1px solid var(--line)}td:last-child{text-align:right;font-weight:800;white-space:nowrap;padding-left:12px}
+.shop{list-style:none;margin:0 0 14px;padding:0}.shop li{display:flex;align-items:center;border-bottom:1px solid var(--line)}
+.ck{display:flex;gap:12px;align-items:center;min-height:46px;font-weight:400;font-size:16px;flex:1;cursor:pointer}.ck input{width:22px;height:22px;min-height:0;flex:none;margin:0;accent-color:var(--btn)}.ck:has(:checked){color:var(--mut);text-decoration:line-through}
+.x{width:46px;height:46px;font-size:24px;color:var(--mut)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+</style>
+<div id="bar"><div class="w"><div class="r"><input id="q" type="search" placeholder="Chercher" aria-label="Chercher" autocomplete="off"><select id="sort" aria-label="Trier"><option value="fam">Par famille</option><option value="vite">Plus rapide</option><option value="az">A à Z</option></select></div><div class="chips" id="chips"></div></div></div>
+<main class="w">
+<div id="list"></div>
+<section id="tools" hidden>
+ <div class="sec"><h2>Deux aliments prêts en même temps</h2><p>Séparateur en place. Choisis ce qui va dans chaque zone, SYNC s'occupe du décalage.</p>
+ <div class="two"><label>Zone 1<select id="z1"></select></label><label>Zone 2<select id="z2"></select></label></div><div id="duo"></div></div>
+ <div class="sec"><h2>Convertir une recette de four</h2><p>Repère courant : 20 °C de moins et un cinquième de temps en moins. Contrôle avant la fin.</p>
+ <div class="two"><label>Température au four (°C)<input id="ct" type="number" inputmode="numeric" min="60" max="280"></label><label>Durée au four (min)<input id="cm" type="number" inputmode="numeric" min="1" max="300"></label><div><span class="mut">Dans l'airfryer</span><div class="big" id="cv"></div></div></div></div>
+ <div class="sec"><h2>Températures à cœur</h2><p>Une sonde vaut mieux que n'importe quel temps de cuisson. Pique au plus épais, sans toucher l'os.</p><table id="core"></table></div>
+ <div class="sec"><h2>Les sept programmes de la molette</h2><p></p><table id="modes"></table></div>
+ <div class="sec"><h2>Ce qui change tout</h2><div class="two" style="margin-top:14px" id="tips"></div></div>
+</section>
+<section id="book" hidden>
+ <div class="sec"><h2>Favoris</h2><div id="favs" class="g"></div></div>
+ <div class="sec"><h2>Liste de courses</h2><div id="shop"></div><form id="sf" class="btns"><input id="si" aria-label="Article à ajouter" placeholder="Ajouter un article" style="flex:1 1 180px;width:auto"><button class="b">Ajouter</button></form></div>
+ <div class="sec"><h2>Mes recettes</h2><div id="own" class="rc"></div><div class="btns"><button class="b go" id="new">Écrire une recette</button></div></div>
+ <div class="sec"><h2>Sauvegarde</h2><p>Tout reste sur cet appareil, dans ce navigateur. Copie ce texte pour le transférer ailleurs, ou colle une sauvegarde pour la restaurer.</p><label>Texte de sauvegarde<textarea id="bk" rows="3" spellcheck="false"></textarea></label><div class="btns"><button class="b" id="bc">Copier ma sauvegarde</button><button class="b" id="br">Restaurer ce texte</button></div></div>
+</section>
+</main>
+
+<style>
+nav{position:fixed;z-index:20;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom,0px)}
+nav a{flex:1;max-width:170px;display:grid;justify-items:center;gap:2px;padding:9px 2px 8px;color:var(--mut);text-decoration:none;font-size:14px;font-weight:600}nav a[aria-current]{color:var(--red)}nav svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#tms{position:fixed;z-index:19;inset:auto 0 calc(66px + env(safe-area-inset-bottom,0px));display:grid;gap:6px;padding:0 10px;max-width:640px;margin:auto}
+.tm{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:4px 12px;align-items:center;background:var(--pan);color:#fff;border-radius:16px;padding:8px 8px 8px 16px;box-shadow:0 4px 18px #0005}.tm b{font-size:24px;font-weight:800;font-variant-numeric:tabular-nums}.tm span{line-height:1.2;font-size:15px}.tm button{min-width:46px;height:44px;border-radius:22px;background:#ffffff22;font-weight:700;padding:0 12px}.tm.done,.tm.act{background:var(--btn)}
+#toast{position:fixed;z-index:40;left:16px;right:16px;top:calc(16px + env(safe-area-inset-top,0px));margin:auto;width:fit-content;max-width:calc(100% - 32px);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:14px;font-weight:600}
+dialog{border:0;padding:0;margin:auto auto 0;width:100%;max-width:680px;max-height:94dvh;border-radius:24px 24px 0 0;background:var(--bg);color:var(--ink);overflow-y:auto;overscroll-behavior:contain}dialog::backdrop{background:#1d0f23b0}
+@media(min-width:760px){dialog{margin:auto;border-radius:24px}}
+.hd{position:sticky;top:0;z-index:2;background:var(--band);color:var(--bink);display:grid;grid-template-columns:56px minmax(0,1fr) auto auto;gap:4px 12px;align-items:center;padding:12px 8px 12px 18px}.hd svg.i{width:56px;height:56px}.hd h2{overflow-wrap:break-word}.hd button{width:46px;height:46px}.hd button svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round;vertical-align:middle}.hd [aria-pressed=true] svg{fill:currentColor}
+.bd{padding:18px 18px 26px;display:grid;gap:20px}
+.pn{background:var(--pan);color:#fff;border-radius:18px;padding:14px;display:grid;gap:12px}
+.pn .z{display:flex;justify-content:space-between;gap:10px;font-weight:700}.pn .z em{font-style:normal;color:#ffcf33}
+.dg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.dg>div{background:#372b3d;border-radius:12px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;padding:6px 6px 6px 14px}
+.dg b{font-size:clamp(22px,6.8vw,38px);line-height:1;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}.dg small{display:block;font-size:13px;color:#d8c9dd;margin-top:4px}.dg .ar{display:grid}.dg .ar button{width:46px;height:44px;border-radius:10px}.dg .ar svg{width:24px;height:24px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}.dg .ar button:active{background:#ffffff2a}
+.pn.s .dg>div{padding:12px 14px}.pn .b{background:#ffffff22}.pn .b.go{background:var(--btn)}.pn .btns{margin:0}.pn .go{flex:1 1 auto}
+dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px}dt{color:var(--mut)}dd{margin:0;font-weight:600}
+.tip{background:var(--band);color:var(--bink);border-radius:14px;padding:14px 16px}
+ol{margin:10px 0 0;padding:0;list-style:none;counter-reset:s;display:grid;gap:12px}ol li{counter-increment:s;display:grid;grid-template-columns:30px minmax(0,1fr)}ol li::before{content:counter(s);font-weight:800;color:var(--red);font-size:18px;line-height:1.35}
+.sv{display:flex;align-items:center;justify-content:space-between;gap:10px}.sv div{display:flex;align-items:center;gap:6px;font-weight:700}.sv button{width:44px;height:44px;border-radius:22px;background:var(--soft);font-size:22px;font-weight:700}
+.ing{list-style:none;padding:0;margin:6px 0 0}.ing li{border-bottom:1px solid var(--line)}
+form.bd{gap:14px}
+.sw{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--soft);border-radius:16px;padding:4px}.sw button{min-height:54px;border-radius:12px;font-weight:700;line-height:1.2}.sw small{display:block;font-size:14px;font-weight:500}.sw [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+</style>
+<div id="tms" aria-label="Minuteurs"></div>
+<nav aria-label="Rubriques">
+<a href="#aliments"><svg viewBox="0 0 24 24"><path d="M5 21C4 14 9 8 15 9c4 1 4 5 1 7-3 3-7 5-11 5ZM16 9l1-5M17 9l5-3M8 15l2 2M12 12l2 2"/></svg>Aliments</a>
+<a href="#recettes"><svg viewBox="0 0 24 24"><path d="M12 6C9 4 6 4 3 4v15c3 0 6 0 9 2 3-2 6-2 9-2V4c-3 0-6 0-9 2ZM12 6v15"/></svg>Recettes</a>
+<a href="#outils"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3ZM12 5v14M6 9h3M15 9h3"/></svg>Duo et repères</a>
+<a href="#carnet"><svg viewBox="0 0 24 24"><path d="M12 20C5 15 3 12 3 8.500a4.500 4.500 0 0 1 9-1 4.500 4.500 0 0 1 9 1C21 12 19 15 12 20Z"/></svg>Carnet</a></nav>
+<dialog id="dlg" aria-label="Détail"></dialog>
+<div id="toast" role="status" hidden></div>
+
+<script>
+/* ALIMENTS
+ nom | famille | icône | mode | °C | min | max | quantité (une zone) | préparation | huile | geste (s=secouer, r=retourner) | source (N=notice Ninja, R=repère) | cœur °C | conseil
+ modes : A Air Fry, M Max Crisp, R Roast, B Bake, H Reheat, D Dehydrate, P Prove */
+const RAW=`
+Asperges|Légumes|vert|A|200|6|8|400 g|Entières, pieds coupés|2 c. à café|s|N||
+Aubergine|Légumes|auberg|A|200|15|18|400 g|Cubes de 2,5 cm|2 c. à soupe|s|R||Elle boit l'huile : mélange-la dans un saladier plutôt que dans le tiroir.
+Betterave crue|Légumes|racine|A|200|40|60|6 petites ou 4 grosses (1 kg)|Entières, non pelées|||N||Cuite quand la pointe du couteau entre sans forcer. La peau s'enlève ensuite toute seule.
+Brocoli|Légumes|brocoli|A|200|11|11|400 g|Fleurettes de 2,5 cm|1 c. à soupe|s|N||Un filet d'eau avec l'huile évite que les pointes brûlent.
+Butternut|Légumes|courge|A|200|16|18|500 à 750 g|Morceaux de 2,5 cm|1 c. à soupe|s|N||
+Carottes|Légumes|carotte|A|200|14|16|500 g|Pelées, tronçons de 1,5 cm|1 c. à soupe|s|N||
+Céleri-rave|Légumes|rave|A|200|14|16|600 g|Pelé, cubes de 1,5 cm|1 c. à soupe|s|N||
+Champignons de Paris|Légumes|champi|A|200|10|10|300 g|Essuyés, en quartiers|1 c. à soupe|s|N||
+Champignons portobello|Légumes|champi|A|180|9|10|250 g|Entiers, badigeonnés|1 c. à soupe||N||
+Chips de kale|Légumes|feuille|A|150|9|9|225 g|Déchiré, sans les côtes, bien sec||s|N||Sale après cuisson, sinon il ramollit.
+Chou-fleur|Légumes|chou|A|200|13|15|600 g|Fleurettes de 2,5 cm|2 c. à soupe|s|N||
+Choux de Bruxelles|Légumes|chouv|A|200|13|15|640 g|Coupés en deux|2 c. à soupe|s|N||
+Courgettes|Légumes|vert|A|200|8|10|500 g|En quatre dans la longueur, puis tronçons de 2,5 cm|1 c. à soupe|s|N||
+Endives|Légumes|chouv|A|180|18|20|4 endives|Coupées en deux dans la longueur|1 c. à soupe|r|R||
+Fenouil|Légumes|chouv|A|190|15|18|2 bulbes|Tranches de 1,5 cm|1 c. à soupe|s|R||
+Haricots verts frais|Légumes|vert|A|200|8|10|400 g|Équeutés|1 c. à soupe|s|N||
+Maïs en épi|Légumes|mais|A|200|15|18|4 épis|Sans les feuilles, bouts coupés|1 c. à soupe|r|N||
+Navets|Légumes|rave|A|200|15|17|500 g|Cubes de 1,5 cm|1 c. à soupe|s|N||
+Oignons|Légumes|oignon|A|180|12|15|3 oignons|Quartiers ou lamelles épaisses|1 c. à soupe|s|R||
+Panais|Légumes|rave|A|200|12|14|500 g|Pelés, tronçons de 1,5 cm|1 c. à soupe|s|N||
+Poireaux|Légumes|vert|A|190|12|15|3 poireaux|Tronçons de 3 cm, bien secs|1 c. à soupe|s|R||
+Pois chiches croustillants|Légumes|pois|A|200|13|16|1 boîte (265 g égouttés)|Rincés et très bien séchés|1 c. à soupe|s|R||Ajoute les épices à la sortie : elles brûlent vite.
+Poivrons entiers|Légumes|poivron|A|200|15|16|4 poivrons (600 g)|Entiers|||N||Enferme-les 10 min dans un saladier couvert : la peau se retire facilement.
+Poivrons en lanières|Légumes|poivron|A|200|10|12|400 g|Lanières de 2 cm|1 c. à soupe|s|R||
+Potimarron|Légumes|courge|A|200|16|18|600 g|Tranches de 2 cm, avec la peau|1 c. à soupe|r|R||
+Tête d'ail|Légumes|oignon|A|180|25|30|1 à 3 têtes|Chapeau coupé, en papillote|1 c. à café par tête||R||
+Tofu ferme|Légumes|cube|A|200|14|16|400 g|Pressé, cubes de 2 cm, 1 c. à soupe de fécule|1 c. à soupe|s|R||
+Tomates cerises|Légumes|tomate|R|200|10|12|400 g|Entières|1 c. à soupe||R||
+Topinambours|Légumes|rave|A|200|18|20|500 g|Brossés, en deux|1 c. à soupe|s|R||
+Frites maison fines|Pommes de terre|frite|A|200|16|18|500 g|Tremper 30 min dans l'eau, bien sécher|½ à 3 c. à soupe|s|N||Secoue toutes les 5 à 6 min.
+Frites maison épaisses|Pommes de terre|frite|A|200|18|20|500 g|Tremper 30 min dans l'eau, bien sécher|½ à 3 c. à soupe|s|N||Secoue toutes les 5 à 6 min.
+Potatoes (quartiers)|Pommes de terre|pdt|A|200|22|26|1 kg|Quartiers de 2,5 cm|1 c. à soupe|s|N||
+Pommes de terre en cubes|Pommes de terre|pdt|A|200|15|20|500 g|Cubes réguliers|2 c. à soupe|s|N||
+Pommes de terre grenaille|Pommes de terre|pdt|A|200|20|24|750 g|Entières, en deux si elles sont grosses|1 c. à soupe|s|R||
+Pommes de terre au four, entières|Pommes de terre|pdt|A|180|43|48|4 (185 à 250 g pièce)|Piquées 3 fois à la fourchette|1 c. à soupe|r|N||
+Patate douce en cubes|Pommes de terre|patd|A|200|20|20|1 kg|Cubes de 2,5 cm|1 c. à soupe|s|N||
+Patate douce entière|Pommes de terre|patd|A|180|32|40|4 (185 à 250 g pièce)|Piquées 3 fois|1 c. à soupe|r|N||
+Frites de patate douce|Pommes de terre|patd|A|200|16|20|500 g|Bâtonnets de 1 cm, 1 c. à soupe de fécule|1 c. à soupe|s|R||
+Blancs de poulet|Volaille|blanc|A|200|18|20|4 (600 g)||À badigeonner|r|N|74|Laisse reposer 5 min avant de couper.
+Hauts de cuisse avec os|Volaille|pilon|A|200|19|22|6 (125 à 150 g pièce)|Avec la peau|À badigeonner|r|N|74|
+Hauts de cuisse désossés|Volaille|blanc|A|200|15|16|6 à 8 (100 g pièce)|Sans la peau|À badigeonner|r|N|74|
+Cuisses de poulet entières|Volaille|pilon|A|190|28|32|2 grosses cuisses|Côté peau en dessous pour commencer|À badigeonner|r|R|74|
+Pilons de poulet|Volaille|pilon|A|200|22|25|6 pilons|Bien séchés|À badigeonner|r|R|74|
+Ailes de poulet|Volaille|aile|A|200|30|32|1 kg|Bien séchées|À badigeonner|s|N|74|
+Poulet entier|Volaille|poulet|R|190|45|55|1 poulet, 2,2 kg maximum|Ficelé si tu veux|À frotter|r|N|75|MegaZone uniquement. Le tableau Ninja annonce 40 à 45 min, sa recette 55 min : seule la sonde tranche.
+Escalopes de poulet ou dinde|Volaille|blanc|A|200|9|11|4 fines (500 g)||À badigeonner|r|R|74|
+Brochettes de poulet|Volaille|broch|A|200|11|13|6 brochettes|Cubes de 2,5 cm. Pics en bois trempés 30 min|À badigeonner|r|R|74|
+Poulet pané maison|Volaille|nugget|A|200|12|14|400 g|Lanières farine, œuf, chapelure|En spray|r|R|74|
+Cordons bleus frais|Volaille|nugget|A|190|12|14|4 pièces||En spray|r|R|74|
+Magrets de canard|Volaille|cote|A|200|18|22|2 (400 g)|Peau quadrillée, poitrine en dessous|À badigeonner|r|N||Récupère la graisse pour des pommes de terre.
+Steaks|Bœuf|steak|A|200|7|10|2 (230 g pièce)|Sortis du frigo 20 min avant|À badigeonner|r|N||7 min : plutôt rosé. 10 min : bien cuit.
+Steaks hachés, burgers maison|Bœuf|burger|A|190|12|14|4 (115 g pièce, 2,5 cm)|||r|N|70|
+Steaks hachés surgelés|Bœuf|burger|A|190|13|15|4 (100 g pièce)|Sans décongeler||r|R|70|
+Côte de bœuf|Bœuf|cote|A|200|18|24|1 (900 g à 1 kg)|À température ambiante|À badigeonner|r|R|52|52 °C à cœur : saignant. 57 °C : à point. Repos de 10 min.
+Rôti de bœuf|Bœuf|roti|R|160|55|55|1 rôti roulé de 1,4 kg|Protéger avec de l'aluminium|À frotter|r|N|57|MegaZone uniquement. Donne une cuisson à point.
+Boulettes de bœuf|Bœuf|boul|A|190|11|13|20 boulettes (500 g)|4 cm de diamètre|En spray|s|R|70|
+Brochettes de bœuf|Bœuf|broch|A|200|9|11|6 brochettes|Cubes de 2,5 cm|À badigeonner|r|R||
+Saucisses|Porc|saucisse|A|200|13|15|8 à 16 (410 à 820 g)|Ne pas piquer||r|N|71|
+Chipolatas|Porc|saucisse|A|200|11|13|8||| r|R|71|
+Merguez|Porc|saucisse|A|200|10|12|8|||r|R|71|Souvent bœuf et mouton. Vide la graisse du tiroir après cuisson.
+Knacki, saucisses de Francfort|Porc|saucisse|A|180|5|6|8|Entaillées en biais||s|R|74|
+Andouillettes|Porc|saucisse|A|190|14|16|4|Piquées une fois||r|R|71|
+Boudin noir|Porc|saucisse|A|180|10|12|4|Piqué||r|R|71|
+Bacon, poitrine fumée|Porc|bacon|A|210|6|6|4 tranches|À plat, sans superposer|||N||
+Côtes de porc avec os|Porc|cote|A|200|12|13|2 (250 g pièce)||À badigeonner|r|N|63|3 min de repos avant de servir.
+Côtes de porc sans os|Porc|cote|A|200|10|12|4 (100 g pièce)||À badigeonner|r|N|63|3 min de repos avant de servir.
+Filet mignon|Porc|roti|A|190|22|27|2 (350 à 500 g pièce)||À badigeonner|r|N|63|5 min de repos sous aluminium.
+Tranche de jambon à griller|Porc|steak|A|190|10|12|1 (225 g)|Couenne entaillée tous les 2 cm. Retourner après 5 min|À badigeonner|r|N||
+Rôti de porc (longe)|Porc|roti|R|190|50|50|1 kg, sans os|Gras quadrillé||r|N|63|MegaZone uniquement. 10 min de repos.
+Épaule de porc roulée|Porc|roti|R|180|90|90|2,3 kg||À frotter|r|N|71|MegaZone uniquement.
+Travers de porc|Porc|ribs|A|180|30|35|800 g|Coupés par 2 ou 3 côtes|À badigeonner|r|R|71|Sauce barbecue seulement les 5 dernières minutes.
+Côtelettes d'agneau|Agneau|cote|A|180|11|12|4 (340 g)||À badigeonner|r|N||
+Tranches de gigot|Agneau|steak|A|180|12|13|3 (300 g)||À badigeonner|r|N||
+Gigot d'agneau entier|Agneau|roti|R|190|70|70|2 kg||À frotter|r|N|71|MegaZone uniquement. Bien cuit : pour un gigot rosé, contrôle dès 50 min (58 à 60 °C).
+Pavés de saumon|Poisson|saumon|A|210|12|14|4 (520 g)|Côté peau en dessous|À badigeonner||N|63|
+Dos de cabillaud|Poisson|filet|A|200|8|10|4 (480 g)|Séchés|À badigeonner||N|63|
+Truite entière|Poisson|poisson|A|200|14|16|2 (250 g pièce)|Vidées, séchées|À badigeonner|r|R|63|
+Sardines|Poisson|poisson|A|200|8|10|8|Vidées|1 c. à soupe|r|R|63|
+Pavés de thon|Poisson|steak|A|200|6|8|2 (150 g pièce)||À badigeonner|r|R||Rosé à 6 min. Pour une cuisson complète : 63 °C à cœur.
+Grosses crevettes crues|Poisson|crevette|A|200|4|4|16 (165 g)|Décortiquées|1 c. à soupe|s|N||Cuites quand elles sont roses et opaques.
+Noix de Saint-Jacques|Poisson|cube|A|200|5|6|12|Très bien séchées|À badigeonner|r|R||
+Croquettes de poisson|Poisson|nugget|A|180|17|18|2 (145 g pièce)|||r|N|63|
+Frites surgelées|Surgelés|frite|M||14|16|500 g|||s|N||
+Potatoes épicées surgelées|Surgelés|pdt|M||16|18|500 g|||s|R||Secoue toutes les 5 min.
+Frites allumettes surgelées|Surgelés|frite|M||11|13|400 g|||s|R||Très fines : elles passent de dorées à brûlées en 2 min.
+Grosses frites surgelées (steakhouse)|Surgelés|frite|M||17|19|500 g|||s|R||
+Frites de patate douce surgelées|Surgelés|patd|M||10|12|400 g|||s|R||Leur sucre brunit vite : contrôle dès 9 min.
+Pommes dauphines surgelées|Surgelés|boul|M||9|11|400 g|||s|R||
+Pommes smiley, pommes duchesse surgelées|Surgelés|pdt|M||10|12|400 g|Une seule couche||r|R||
+Goujons de poisson panés|Surgelés|nugget|M||10|10|275 g|||s|N|63|
+Bouchées de camembert panées|Surgelés|boul|M||6|7|200 g|Une seule couche|||R||Arrête dès que le fromage perle.
+Jalapeños farcis panés|Surgelés|nem|M||7|9|250 g|Une seule couche|||R||
+Accras de morue surgelés|Surgelés|boul|M||7|9|300 g|||s|R|63|
+Falafels surgelés|Surgelés|boul|M||8|10|300 g||En spray|s|R||
+Churros surgelés|Surgelés|nem|M||7|9|250 g|Une seule couche||s|R||Roule-les dans le sucre dès la sortie.
+Brocoli surgelé|Surgelés|brocoli|A|200|12|14|400 g|Sans décongeler|1 c. à soupe|s|R||
+Haricots verts surgelés|Surgelés|vert|A|200|12|15|400 g|Sans décongeler|1 c. à soupe|s|R||
+Légumes pour poêlée, surgelés|Surgelés|courge|A|200|14|17|500 g|Sans décongeler|1 c. à soupe|s|R||
+Frites gaufrettes|Surgelés|frite|M||14|16|550 g|||s|N||
+Pommes noisettes|Surgelés|boul|M||12|12|500 g|||s|N||
+Potatoes rôties surgelées|Surgelés|pdt|A|190|20|20|700 g|||s|N||
+Galettes de pommes de terre|Surgelés|nugget|A|200|15|15|7 (390 g)|Une seule couche||r|N||
+Croquettes de pommes de terre|Surgelés|nugget|A|190|18|19|550 g|||s|N||
+Nuggets de poulet|Surgelés|nugget|M||9|10|400 g|||s|N|74|
+Tenders, aiguillettes panées|Surgelés|nugget|M||12|12|400 g|||s|N|74|
+Popcorn de poulet|Surgelés|boul|M||12|12|500 g|||s|N|74|
+Ailes de poulet surgelées|Surgelés|aile|M||30|30|1 kg|||s|N|74|
+Poulet Kiev|Surgelés|nugget|A|180|20|22|4 (500 g)|||r|N|74|Le beurre à l'intérieur est brûlant : attends 2 min.
+Cordons bleus surgelés|Surgelés|nugget|A|190|14|16|4 (400 g)|||r|R|74|
+Poisson pané (bâtonnets)|Surgelés|nugget|A|200|9|10|10 (280 g)|||r|N|63|
+Filets de poisson panés|Surgelés|nugget|A|200|13|15|4 (440 g)|||r|N|63|
+Filets de poisson en beignet|Surgelés|nugget|A|180|18|18|4 (440 g)|||r|N|63|
+Crevettes tempura|Surgelés|crevette|A|190|8|9|8 (140 g)|||r|N||
+Calamars panés|Surgelés|anneau|A|200|10|12|400 g||En spray|s|R||
+Oignons frits (onion rings)|Surgelés|anneau|M||10|10|300 g|||s|N||
+Bâtonnets de mozzarella|Surgelés|fromb|M||7|8|180 g|Une seule couche|||N||Arrête dès que le fromage perle.
+Champignons panés à l'ail|Surgelés|boul|A|190|10|12|300 g|||s|N||
+Burgers végétaux|Surgelés|burger|A|200|11|11|4 (265 g)|Une seule couche||r|N||
+Nuggets végétaux|Surgelés|nugget|A|200|8|8|14 (320 g)|Une seule couche||s|N||
+Saucisses végétales|Surgelés|saucisse|A|190|9|10|6 (270 g)|||r|N||
+Nems et rouleaux de printemps|Surgelés|nem|A|200|10|12|8||En spray|r|R|74|
+Samoussas|Surgelés|samo|A|190|8|10|10||En spray|r|R|74|
+Pizza surgelée en parts|Surgelés|pizza|A|180|9|12|Une demi-pizza par zone|Coupée pour tenir à plat|||R||
+Œufs façon durs|Œufs, fromage, pain|oeuf|A|150|12|13|6|Sortis du frigo 15 min avant|||R||Plonge-les tout de suite dans l'eau glacée.
+Œufs façon mollets|Œufs, fromage, pain|oeuf|A|150|9|10|6|Sortis du frigo 15 min avant|||R||Ils varient selon le calibre : teste avec un seul œuf la première fois.
+Camembert rôti|Œufs, fromage, pain|from|B|180|10|12|1|Déballé, dans un petit plat à four, entaillé|||R||Miel, thym ou ail dans les entailles.
+Halloumi|Œufs, fromage, pain|fromb|A|200|8|10|225 g|Tranches de 1 cm|1 c. à café|r|R||
+Croque-monsieur|Œufs, fromage, pain|croque|A|190|7|8|2|Beurré à l'extérieur, fixé avec un cure-dent||r|R||
+Pain à toaster|Œufs, fromage, pain|pain|A|200|3|4|2 à 4 tranches|||r|R||
+Baguette précuite|Œufs, fromage, pain|pain|B|190|7|9|2 demi-baguettes|Humidifiées à la main|||R||
+Pain de la veille|Œufs, fromage, pain|pain|H|170|3|4|½ baguette|Humidifié à la main|||R||
+Croissants, pains au chocolat crus surgelés|Œufs, fromage, pain|crois|B|160|16|19|4|Suivre le temps de pousse du paquet|||R||
+Part de pizza à réchauffer|Œufs, fromage, pain|pizza|H|170|4|5|2 à 3 parts|||| R||
+Ananas|Fruits et noix|ananas|A|200|9|11|½ ananas|Tranches de 1,5 cm|En spray|r|R||
+Bananes|Fruits et noix|banane|A|180|7|9|3|En deux dans la longueur, un peu de sucre|En spray||R||
+Pêches et nectarines|Fruits et noix|peche|A|180|8|10|4|En oreillons|En spray||R||
+Poires|Fruits et noix|poire|B|170|14|17|3|En deux, épépinées|||R||
+Pommes au four|Fruits et noix|pomme|B|160|28|32|4|Évidées, peau incisée tout autour|||R||
+Châtaignes|Fruits et noix|noix|A|200|15|18|500 g|Incise la peau de chaque châtaigne||s|R||Sans incision, elles éclatent. Pèle-les chaudes.
+Noix, amandes, noisettes|Fruits et noix|noix|R|160|6|8|200 g|Une seule couche||s|R||Elles brûlent en une minute : surveille la fin.
+Pommes séchées|À déshydrater|pomme|D|60|420|480|2 ou 3|Tranches de 3 mm, eau citronnée, séchées|||N||
+Bananes séchées|À déshydrater|banane|D|60|480|600|2 ou 3|Tranches de 3 mm|||N||
+Mangue séchée|À déshydrater|peche|D|60|360|480|2|Tranches de 3 mm|||N||
+Ananas séché|À déshydrater|ananas|D|60|360|480|1|Tranches de 3 mm à 1,25 cm|||N||
+Fraises séchées|À déshydrater|fraise|D|60|360|480|250 g|En deux ou tranches de 1,25 cm|||N||
+Tomates séchées|À déshydrater|tomate|D|60|360|480|4|Tranches de 3 mm|||N||
+Champignons séchés|À déshydrater|champi|D|60|360|480|250 g|Brossés, sans les laver|||N||
+Betterave séchée|À déshydrater|racine|D|60|360|480|2|Tranches de 3 mm|||N||
+Aubergine séchée|À déshydrater|auberg|D|60|360|480|1|Tranches de 3 mm, blanchies|||N||
+Gingembre séché|À déshydrater|rave|D|60|360|360|1 racine|Tranches de 3 mm|||N||
+Herbes fraîches|À déshydrater|feuille|D|60|240|240|1 à 2 bouquets|Rincées, séchées, sans tiges|||N||
+Viande séchée (bœuf, volaille)|À déshydrater|bacon|D|70|300|420|300 g|Tranches de 6 mm marinées une nuit|||N||La déshydratation seule ne tue pas toutes les bactéries. Cuis d'abord la viande : 71 °C à cœur pour le bœuf, 74 °C pour la volaille (consigne USDA).
+Saumon séché|À déshydrater|saumon|D|70|180|300|300 g|Tranches de 6 mm marinées une nuit|||N||Cuis d'abord le poisson à 63 °C à cœur, et garde-le ensuite au réfrigérateur.
+`;
+
+
+/* second programme possible : nom | mode | °C | min | max | source */
+const ALT=`
+Frites surgelées|A|180|20|20|N
+Nuggets de poulet|A|200|10|12|N
+Potatoes épicées surgelées|A|200|20|23|R
+Frites allumettes surgelées|A|200|14|16|R
+Grosses frites surgelées (steakhouse)|A|200|21|24|R
+Frites de patate douce surgelées|A|190|14|16|R
+Pommes dauphines surgelées|A|190|12|14|R
+Pommes smiley, pommes duchesse surgelées|A|200|13|15|R
+Goujons de poisson panés|A|200|11|13|R
+Bouchées de camembert panées|A|190|8|9|R
+Jalapeños farcis panés|A|190|9|11|R
+Accras de morue surgelés|A|190|9|11|R
+Falafels surgelés|A|190|10|13|R
+Churros surgelés|A|190|9|11|R
+Frites gaufrettes|A|200|17|20|R
+Pommes noisettes|A|200|14|16|R
+Tenders, aiguillettes panées|A|200|13|15|R
+Popcorn de poulet|A|200|13|15|R
+Ailes de poulet surgelées|A|200|33|36|R
+Oignons frits (onion rings)|A|200|11|13|R
+Bâtonnets de mozzarella|A|190|8|10|R
+Potatoes rôties surgelées|M||15|17|R
+Galettes de pommes de terre|M||12|13|R
+Croquettes de pommes de terre|M||13|15|R
+Cordons bleus surgelés|M||12|14|R
+Poisson pané (bâtonnets)|M||8|9|R
+Filets de poisson panés|M||11|13|R
+Filets de poisson en beignet|M||13|15|R
+Crevettes tempura|M||7|8|R
+Calamars panés|M||8|10|R
+Champignons panés à l'ail|M||8|10|R
+Nuggets végétaux|M||6|7|R
+Nems et rouleaux de printemps|M||8|10|R
+Samoussas|M||7|8|R
+`;
+/* nom affiché différent, l'identifiant d'origine reste */
+const NOM={'Potatoes rôties surgelées':'Pommes de terre rôties surgelées'};
+
+/* RECETTES  s: réglages [zone, mode, °C, minutes, geste]  i: "quantité;unité;ingrédient" */
+const REC=[
+{n:"Frites et nuggets en MAX CRISP",c:"Surgelés",ic:"nugget",p:2,sv:3,s:[["MEGAZONE","M",240,15,"s"]],i:["500;g;de frites surgelées","300;g;de nuggets de poulet surgelés","3;c. à soupe;de sauce au choix"],e:["Retire le séparateur et verse les frites encore congelées. MEGAZONE, molette sur MAX CRISP, 15 minutes.","Quand il reste 10 minutes, secoue les frites et ajoute les nuggets par-dessus.","Secoue encore une fois à 5 minutes de la fin.","Coupe un nugget : il doit être brûlant à cœur (74 °C)."],t:"Sale à la sortie seulement : le sel ramollit les frites pendant la cuisson."},
+{n:"Frites chargées cheddar et bacon",c:"Surgelés",ic:"frite",p:5,sv:2,s:[["ZONE 1","M",240,16,"s"]],i:["500;g;de frites surgelées","6;tranches;de bacon","80;g;de cheddar râpé","2;c. à soupe;de crème épaisse","1;c. à soupe;de ciboulette"],e:["Cuis les frites en MAX CRISP en secouant toutes les 5 minutes.","Pendant ce temps, fais dorer le bacon à la poêle, puis émiette-le.","Verse les frites dans un plat, ajoute le cheddar et le bacon aussitôt pour qu'il fonde.","Termine avec la crème et la ciboulette."],t:""},
+{n:"Potatoes surgelées, sauce blanche au citron",c:"Surgelés",ic:"pdt",p:5,sv:3,s:[["ZONE 1","M",240,17,"s"]],v:1,i:["500;g;de potatoes surgelées","150;g;de yaourt grec","1;gousse;d'ail","½;;citron","1;c. à soupe;de persil haché"],e:["Verse les potatoes congelées en zone 1. MAX CRISP, 17 minutes, en secouant toutes les 5 minutes.","Mélange yaourt, ail râpé, jus de citron, persil, sel et poivre.","Sers les potatoes dès la sortie, sauce à côté."],t:""},
+{n:"Wrap croustillant au poulet pané",c:"Surgelés",ic:"nem",p:10,sv:2,s:[["ZONE 1","M",240,12,"s"]],i:["6;;tenders de poulet surgelés","2;;grandes tortillas","4;feuilles;de salade","1;;tomate","40;g;de cheddar râpé","2;c. à soupe;de sauce césar"],e:["Cuis les tenders congelés en MAX CRISP. Secoue à mi-cuisson et vérifie 74 °C à cœur.","Tartine les tortillas de sauce, ajoute salade, tomate en dés et cheddar.","Dépose les tenders chauds, roule bien serré et coupe en deux."],t:""},
+{n:"Poulet rôti du dimanche et légumes",c:"Plats",ic:"poulet",p:15,sv:4,s:[["MEGAZONE","R",190,55,"r"]],i:["1;;poulet de 1,5 à 2 kg","1;;citron","4;gousses;d'ail","3;brins;de thym","2;c. à soupe;d'huile d'olive","500;g;de carottes","300;g;de panais","1;c. à café;de sel"],e:["Glisse le citron coupé en deux, l'ail et le thym dans le poulet. Frotte la peau avec 1 c. à soupe d'huile et le sel.","Pose le poulet au centre du tiroir, sans le séparateur, poitrine en dessous. Lance ROAST.","À mi-cuisson, retourne-le poitrine vers le haut.","Mélange les légumes en tronçons avec le reste d'huile. Ajoute-les autour du poulet quand il reste 18 minutes et remue-les deux fois.","Vérifie 75 °C dans le gras de la cuisse, laisse reposer 10 minutes, découpe."],t:"Le jus au fond du tiroir fait une sauce express avec une cuillère de moutarde."},
+{n:"Poulet croustillant au paprika et potatoes",c:"Duo",ic:"pilon",p:15,sv:2,s:[["ZONE 1","A",200,22,"r"],["ZONE 2","A",200,24,"s"]],i:["4;;hauts de cuisse avec os","700;g;de pommes de terre","2;c. à soupe;d'huile","2;c. à café;de paprika fumé","1;c. à café;d'ail en poudre","1;c. à café;de sel","½;c. à café;de poivre"],e:["Sèche le poulet au papier absorbant. Mélange-le avec la moitié de l'huile et des épices.","Coupe les pommes de terre en quartiers, enrobe-les avec le reste.","Séparateur en place : poulet peau en dessous en zone 1, potatoes en zone 2.","Règle chaque zone, appuie sur SYNC puis START.","Retourne le poulet et secoue les potatoes à mi-cuisson. Vérifie 74 °C dans le poulet."],t:"Pour une peau encore plus croustillante, sale le poulet la veille et laisse-le au frigo à découvert."},
+{n:"Saumon laqué miel-soja et brocoli",c:"Duo",ic:"saumon",p:10,sv:2,s:[["ZONE 1","A",200,12,""],["ZONE 2","A",200,11,"s"]],i:["2;;pavés de saumon","300;g;de brocoli","2;c. à soupe;de sauce soja","1;c. à soupe;de miel","1;c. à café;de gingembre râpé","1;c. à soupe;d'huile","1;c. à soupe;de sésame"],e:["Mélange soja, miel et gingembre. Badigeonne le saumon, garde le reste.","Enrobe les fleurettes d'huile avec 1 c. à soupe d'eau.","Saumon peau en dessous en zone 1, brocoli en zone 2. SYNC, START.","Fais bouillir le reste de sauce 1 minute, nappe le saumon à la sortie, parsème de sésame."],t:"Le miel colore vite : couvre d'aluminium si le dessus fonce avant la fin."},
+{n:"Fish and chips léger",c:"Duo",ic:"filet",p:40,sv:2,s:[["ZONE 1","A",200,10,"r"],["ZONE 2","A",200,20,"s"]],i:["2;;dos de cabillaud","500;g;de pommes de terre à frites","40;g;de farine","1;;œuf","60;g;de chapelure panko","2;c. à soupe;d'huile","1;;citron"],e:["Taille des frites épaisses, trempe-les 30 minutes dans l'eau froide, sèche-les vraiment bien, puis enrobe-les d'une cuillère d'huile.","Sale le poisson, passe-le dans la farine, l'œuf battu et la panko mélangée au reste d'huile.","Poisson en zone 1, frites en zone 2. SYNC, START.","Secoue les frites toutes les 6 minutes et retourne le poisson une fois. Sers avec le citron."],t:"Le poisson démarrera 10 minutes après les frites : SYNC s'en occupe."},
+{n:"Steak frites",c:"Duo",ic:"steak",p:40,sv:2,s:[["ZONE 1","A",200,8,"r"],["ZONE 2","A",200,18,"s"]],i:["2;;steaks de 230 g","500;g;de pommes de terre à frites","2;c. à soupe;d'huile","30;g;de beurre mou","1;c. à soupe;de persil haché","1;gousse;d'ail"],e:["Taille les frites finement, trempe-les 30 minutes, sèche-les et enrobe-les d'huile.","Sors les steaks du frigo. Badigeonne-les d'huile et sale-les.","Mélange beurre, persil et ail râpé.","Steaks en zone 1, frites en zone 2. SYNC, START. Retourne la viande à mi-cuisson.","Laisse reposer les steaks 3 minutes avec le beurre persillé."],t:"8 minutes donnent une viande rosée sur un steak de 230 g. Un steak fin cuit plus vite."},
+{n:"Saucisses, poivrons et oignons",c:"Duo",ic:"saucisse",p:10,sv:3,s:[["ZONE 1","A",200,14,"r"],["ZONE 2","A",200,12,"s"]],i:["6;;saucisses","2;;poivrons","2;;oignons rouges","1;c. à soupe;d'huile","1;c. à café;d'origan","6;;petits pains"],e:["Coupe poivrons et oignons en lanières épaisses, mélange avec huile et origan.","Saucisses en zone 1, légumes en zone 2. SYNC, START.","Remue les légumes et retourne les saucisses à mi-cuisson.","Sers dans les pains avec de la moutarde."],t:""},
+{n:"Ailes de poulet barbecue",c:"Apéro",ic:"aile",p:10,sv:4,s:[["ZONE 1","A",200,30,"s"]],i:["1;kg;d'ailes de poulet","1;c. à soupe;d'huile","1;c. à café;de levure chimique","1;c. à café;de sel","1;c. à café;de paprika","120;ml;de sauce barbecue"],e:["Sèche les ailes, mélange-les avec huile, levure, sel et paprika.","Étale-les dans la zone 1. Lance AIR FRY et secoue toutes les 8 minutes.","Quand il reste 4 minutes, enrobe-les de la moitié de la sauce puis termine la cuisson.","Vérifie 74 °C près de l'os. Sers avec le reste de sauce."],t:"La levure chimique assèche la peau et la rend très croustillante."},
+{n:"Nuggets de poulet maison",c:"Plats",ic:"nugget",p:20,sv:4,s:[["MEGAZONE","A",200,12,"r"]],i:["600;g;de blancs de poulet","60;g;de farine","2;;œufs","120;g;de corn flakes écrasés","1;c. à café;de paprika","1;c. à café;de sel","1;c. à soupe;d'huile"],e:["Coupe le poulet en morceaux de 3 cm et sale-le.","Passe-le dans la farine, l'œuf battu, puis les corn flakes mélangés au paprika et à l'huile.","Dispose en une couche dans la MegaZone. Retourne à mi-cuisson.","Coupe le plus gros : il doit être blanc à cœur (74 °C)."],t:"Congèle-les crus sur une plaque, puis cuis-les sans décongeler : 15 à 16 minutes."},
+{n:"Blancs de poulet citron et herbes",c:"Plats",ic:"blanc",p:10,sv:4,s:[["ZONE 1","A",200,18,"r"]],i:["4;;blancs de poulet","2;c. à soupe;d'huile d'olive","1;;citron","2;gousses;d'ail","2;c. à café;d'herbes de Provence","1;c. à café;de sel"],e:["Mélange huile, zeste et jus d'un demi-citron, ail râpé, herbes et sel. Enrobe le poulet.","Dépose en zone 1 et lance AIR FRY. Retourne à mi-cuisson.","Vérifie 74 °C, laisse reposer 5 minutes, arrose du reste de citron."],t:"Aplatis la partie épaisse au rouleau pour une cuisson régulière."},
+{n:"Filet mignon moutarde et miel",c:"Plats",ic:"roti",p:10,sv:4,s:[["ZONE 1","A",190,24,"r"]],i:["2;;filets mignons de 400 g","2;c. à soupe;de moutarde à l'ancienne","1;c. à soupe;de miel","1;c. à soupe;d'huile","2;brins;de romarin"],e:["Mélange moutarde, miel et huile. Badigeonne la viande, sale, poivre, ajoute le romarin.","Dépose en zone 1. Retourne à mi-cuisson et remets une couche de sauce.","Sors la viande à 63 °C à cœur, laisse-la 5 minutes sous aluminium, puis tranche."],t:""},
+{n:"Burgers maison",c:"Plats",ic:"burger",p:15,sv:4,s:[["ZONE 1","A",190,13,"r"],["ZONE 2","A",180,2,""]],i:["460;g;de bœuf haché à 15 %","4;;pains à burger","4;tranches;de cheddar","1;;oignon rouge","1;;tomate","4;feuilles;de salade","4;c. à soupe;de sauce au choix"],e:["Forme 4 steaks de 2,5 cm d'épaisseur, creuse légèrement le centre avec le pouce. Sale au dernier moment.","Steaks en zone 1, pains ouverts en zone 2. SYNC, START.","Retourne les steaks à mi-cuisson.","Vérifie 70 °C à cœur, pose le cheddar et referme le tiroir 1 minute, appareil arrêté.","Monte les burgers."],t:"Fixe le fromage avec un cure-dent, sinon la ventilation l'emporte."},
+{n:"Boulettes à l'italienne",c:"Plats",ic:"boul",p:20,sv:4,s:[["ZONE 1","A",190,12,"s"]],i:["500;g;de bœuf haché","50;g;de chapelure","1;;œuf","40;g;de parmesan râpé","2;gousses;d'ail","1;c. à soupe;de persil","400;g;de sauce tomate"],e:["Mélange tout sauf la sauce, sans trop travailler la viande. Forme 20 boulettes.","Dépose en une couche en zone 1. Secoue à mi-cuisson.","Réchauffe la sauce, ajoute les boulettes à la sortie (70 °C à cœur). Sers avec des pâtes."],t:""},
+{n:"Travers de porc barbecue",c:"Plats",ic:"ribs",p:10,sv:3,s:[["MEGAZONE","A",180,35,"r"]],i:["1.2;kg;de travers de porc","1;c. à soupe;de sucre roux","2;c. à café;de paprika fumé","1;c. à café;d'ail en poudre","1;c. à café;de sel","150;ml;de sauce barbecue"],e:["Retire la membrane côté os, coupe en morceaux de 3 côtes.","Frotte avec le sucre et les épices.","Cuis en MegaZone, côté os au-dessus pour commencer. Retourne à mi-cuisson.","Badigeonne de sauce quand il reste 5 minutes."],t:"Pour une viande qui se détache toute seule : 1 h à 160 °C en papillote d'aluminium avant l'étape de cuisson."},
+{n:"Fajitas de poulet",c:"Plats",ic:"poivron",p:15,sv:4,s:[["MEGAZONE","A",200,15,"s"]],i:["500;g;de blancs de poulet","3;;poivrons","1;;oignon","2;c. à soupe;d'huile","1;c. à café;de cumin","1;c. à café;de paprika","½;c. à café;de piment","8;;tortillas","1;;citron vert"],e:["Coupe poulet, poivrons et oignon en lanières de 1,5 cm. Mélange avec huile, épices et sel.","Étale dans la MegaZone. Secoue toutes les 5 minutes.","Vérifie que le poulet est cuit (74 °C), presse le citron vert.","Garnis les tortillas chaudes, avec crème et avocat si tu veux."],t:""},
+{n:"Cabillaud en croûte d'herbes",c:"Plats",ic:"filet",p:10,sv:4,s:[["ZONE 1","A",200,10,""]],i:["4;;dos de cabillaud","60;g;de chapelure","30;g;de beurre fondu","2;c. à soupe;de persil haché","1;c. à soupe;de moutarde","1;;citron"],e:["Sèche et sale le poisson, étale une fine couche de moutarde sur le dessus.","Mélange chapelure, beurre, persil et zeste de citron. Presse sur le poisson.","Cuis en zone 1 sans retourner, jusqu'à 63 °C à cœur."],t:""},
+{n:"Crevettes ail et citron",c:"Apéro",ic:"crevette",p:10,sv:2,s:[["ZONE 1","A",200,4,"s"]],i:["300;g;de grosses crevettes crues décortiquées","1;c. à soupe;d'huile d'olive","2;gousses;d'ail","½;;citron","1;c. à soupe;de persil","1;pincée;de piment"],e:["Sèche les crevettes, mélange-les avec huile, ail râpé, piment et sel.","Étale en une couche. Secoue après 2 minutes.","Elles doivent être roses et opaques. Ajoute citron et persil."],t:""},
+{n:"Gratin de pâtes au fromage",c:"Plats",ic:"from",p:20,sv:4,s:[["MEGAZONE","B",170,20,""]],v:1,i:["300;g;de macaronis","30;g;de beurre","30;g;de farine","500;ml;de lait","180;g;de comté ou cheddar râpé","30;g;de chapelure"],e:["Cuis les pâtes 2 minutes de moins que sur le paquet.","Fais fondre le beurre, ajoute la farine puis le lait en fouettant jusqu'à épaississement. Incorpore 140 g de fromage.","Mélange avec les pâtes dans un plat à four qui tient dans le tiroir. Ajoute chapelure et reste de fromage.","Lance BAKE. Couvre d'aluminium si le dessus colore trop vite."],t:"Mesure ton plat avant de le remplir : il faut un peu d'espace autour pour que l'air circule."},
+{n:"Poivrons farcis au riz et à la feta",c:"Végétarien",ic:"poivron",p:20,sv:4,s:[["MEGAZONE","R",180,20,""]],v:1,i:["4;;poivrons","250;g;de riz cuit","150;g;de feta","200;g;de tomates concassées","1;;petit oignon","1;c. à café;d'origan","1;c. à soupe;d'huile d'olive"],e:["Coupe les poivrons en deux dans la longueur, retire les graines, badigeonne d'huile.","Mélange riz, feta, tomates, oignon finement haché et origan. Garnis les poivrons.","Cuis en MegaZone jusqu'à ce que les poivrons soient tendres et le dessus doré."],t:"Utilise un riz refroidi rapidement et conservé au frigo moins de 24 h."},
+{n:"Tofu croustillant sésame-soja",c:"Végétarien",ic:"cube",p:20,sv:2,s:[["ZONE 1","A",200,15,"s"]],v:1,i:["400;g;de tofu ferme","2;c. à soupe;de sauce soja","2;c. à soupe;de fécule de maïs","1;c. à soupe;d'huile","1;c. à soupe;de sirop d'érable","1;c. à soupe;de sésame"],e:["Presse le tofu 15 minutes entre deux torchons, coupe-le en cubes.","Mélange avec 1 c. à soupe de soja, puis la fécule, puis l'huile.","Cuis en une couche en secouant deux fois.","Enrobe avec le reste de soja, le sirop et le sésame."],t:""},
+{n:"Falafels",c:"Végétarien",ic:"boul",p:20,sv:4,s:[["ZONE 1","A",190,15,"r"]],v:1,i:["250;g;de pois chiches secs trempés 12 h","1;;oignon","3;gousses;d'ail","1;bouquet;de persil et coriandre","2;c. à café;de cumin","1;c. à café;de levure chimique","2;c. à soupe;de farine","2;c. à soupe;d'huile"],e:["Égoutte et sèche les pois chiches trempés, sans les cuire. Mixe-les grossièrement avec oignon, ail et herbes.","Ajoute cumin, levure, farine et sel. Laisse 30 minutes au frigo.","Forme 20 boulettes aplaties, badigeonne d'huile sur toutes les faces.","Cuis en une couche, retourne à mi-cuisson."],t:"Les pois chiches en boîte donnent une pâte trop humide qui s'effondre."},
+{n:"Aubergines miso",c:"Végétarien",ic:"auberg",p:10,sv:2,s:[["ZONE 1","A",190,20,""]],v:1,i:["2;;aubergines","1;c. à soupe;d'huile","2;c. à soupe;de miso blanc","1;c. à soupe;de miel","1;c. à soupe;de vinaigre de riz","1;c. à café;de sésame"],e:["Coupe les aubergines en deux, quadrille la chair, badigeonne d'huile.","Cuis 15 minutes, chair vers le haut.","Étale le mélange miso, miel et vinaigre. Termine les 5 dernières minutes.","Parsème de sésame."],t:""},
+{n:"Gnocchis croustillants tomate-mozzarella",c:"Végétarien",ic:"boul",p:5,sv:2,s:[["MEGAZONE","A",200,14,"s"]],v:1,i:["500;g;de gnocchis frais à poêler","250;g;de tomates cerises","2;c. à soupe;d'huile d'olive","1;c. à café;d'origan","125;g;de mozzarella en billes","1;poignée;de basilic"],e:["Mélange gnocchis crus, tomates, huile, origan et sel.","Étale dans la MegaZone, secoue toutes les 5 minutes.","Ajoute mozzarella et basilic à la sortie, mélange : elle fond toute seule."],t:""},
+{n:"Quiche sans pâte aux légumes",c:"Végétarien",ic:"oeuf",p:15,sv:4,s:[["MEGAZONE","B",160,30,""]],v:1,i:["4;;œufs","200;ml;de crème","200;ml;de lait","80;g;de farine","150;g;de brocoli cuit","100;g;d'emmental râpé","1;pincée;de muscade"],e:["Fouette farine et œufs, ajoute crème et lait, sale et poivre.","Répartis brocoli et fromage dans un moule beurré qui tient dans le tiroir, verse l'appareil.","Lance BAKE. Le centre doit être pris (72 °C environ). Repos de 10 minutes."],t:""},
+{n:"Chou-fleur rôti façon buffalo",c:"Apéro",ic:"chou",p:10,sv:4,s:[["ZONE 1","A",200,15,"s"]],v:1,i:["600;g;de chou-fleur","2;c. à soupe;d'huile","2;c. à soupe;de fécule de maïs","1;c. à café;de paprika","60;ml;de sauce piquante","20;g;de beurre"],e:["Enrobe les fleurettes d'huile, puis de fécule, paprika et sel.","Cuis en secouant deux fois.","Mélange la sauce piquante avec le beurre fondu, enrobe et sers aussitôt."],t:""},
+{n:"Camembert rôti miel et noix",c:"Apéro",ic:"from",p:5,sv:4,s:[["ZONE 1","B",180,11,""]],v:1,i:["1;;camembert","1;c. à soupe;de miel","30;g;de noix","1;brin;de thym","1;;baguette"],e:["Déballe entièrement le fromage et pose-le dans un petit plat à four.","Quadrille la croûte, glisse le thym, ajoute les noix.","Cuis jusqu'à ce que le centre soit coulant. Verse le miel et sers avec le pain toasté."],t:""},
+{n:"Chips de tortilla",c:"Apéro",ic:"samo",p:5,sv:4,s:[["MEGAZONE","A",180,6,"s"]],v:1,i:["5;;tortillas de maïs ou de blé","1;c. à soupe;d'huile","1;c. à café;de paprika","½;c. à café;de sel"],e:["Badigeonne les tortillas, coupe-les en 8 triangles, assaisonne.","Cuis en deux fournées en secouant à mi-cuisson.","Elles finissent de durcir en refroidissant."],t:"Ajoute la seconde fournée à 4 minutes de cuisson : le tiroir est déjà chaud."},
+{n:"Feuilletés saucisse",c:"Apéro",ic:"nem",p:15,sv:6,s:[["MEGAZONE","B",180,14,""]],i:["1;;pâte feuilletée","12;;petites saucisses cocktail","1;c. à soupe;de moutarde","1;;jaune d'œuf","1;c. à soupe;de sésame"],e:["Coupe la pâte en 12 bandes, tartine de moutarde, enroule autour des saucisses.","Dore au jaune d'œuf, ajoute le sésame.","Espace-les dans le tiroir. Ils doivent être bien dorés dessous aussi."],t:""},
+{n:"Tartines tomate-mozza express",c:"Apéro",ic:"pain",p:5,sv:2,s:[["ZONE 1","A",190,6,""]],v:1,i:["4;tranches;de pain de campagne","2;;tomates","125;g;de mozzarella","1;c. à soupe;d'huile d'olive","1;c. à café;d'origan"],e:["Frotte le pain d'huile, ajoute les tomates en tranches et la mozzarella bien égouttée.","Cuis jusqu'à ce que le fromage gratine. Finis avec l'origan."],t:""},
+{n:"Ratatouille rôtie",c:"Accompagnements",ic:"tomate",p:15,sv:4,s:[["MEGAZONE","R",190,24,"s"]],v:1,i:["1;;aubergine","2;;courgettes","1;;poivron","1;;oignon","300;g;de tomates cerises","3;c. à soupe;d'huile d'olive","2;gousses;d'ail","2;c. à café;d'herbes de Provence"],e:["Coupe tout en cubes de 2 cm, sauf les tomates. Mélange avec huile, ail, herbes et sel.","Mets d'abord aubergine, poivron et oignon dans la MegaZone.","Ajoute courgettes et tomates quand il reste 14 minutes. Secoue régulièrement."],t:""},
+{n:"Pommes de terre hasselback",c:"Accompagnements",ic:"pdt",p:15,sv:4,s:[["ZONE 1","A",180,42,""]],v:1,i:["4;;pommes de terre de 180 g","30;g;de beurre fondu","1;c. à soupe;d'huile","2;gousses;d'ail","2;brins;de romarin","½;c. à café;de fleur de sel"],e:["Entaille les pommes de terre tous les 3 mm sans couper le fond (pose-les entre deux baguettes).","Badigeonne d'huile. Lance la cuisson.","À mi-cuisson, fais couler le beurre à l'ail entre les tranches qui se sont ouvertes.","Termine avec romarin et fleur de sel."],t:""},
+{n:"Carottes rôties miel et cumin",c:"Accompagnements",ic:"carotte",p:10,sv:4,s:[["ZONE 1","A",200,15,"s"]],v:1,i:["500;g;de carottes","1;c. à soupe;d'huile d'olive","1;c. à soupe;de miel","1;c. à café;de cumin","½;c. à café;de sel"],e:["Coupe les carottes en bâtonnets, mélange avec huile, cumin et sel.","Cuis en secouant à mi-cuisson.","Ajoute le miel quand il reste 3 minutes."],t:""},
+{n:"Pain à l'ail",c:"Accompagnements",ic:"pain",p:5,sv:4,s:[["MEGAZONE","A",180,6,""]],v:1,i:["1;;baguette","70;g;de beurre mou","3;gousses;d'ail","2;c. à soupe;de persil","30;g;de parmesan"],e:["Mélange beurre, ail râpé, persil et parmesan.","Ouvre la baguette, coupe-la à la longueur du tiroir, tartine.","Cuis jusqu'à ce que les bords soient dorés."],t:""},
+{n:"Cookies aux pépites de chocolat",c:"Desserts",ic:"cookie",p:15,sv:12,u:"cookies",s:[["MEGAZONE","B",160,9,""]],v:1,i:["120;g;de beurre mou","90;g;de sucre roux","50;g;de sucre","1;;œuf","190;g;de farine","½;c. à café;de levure chimique","150;g;de pépites de chocolat","1;pincée;de sel"],e:["Bats beurre et sucres, ajoute l'œuf, puis farine, levure et sel. Incorpore le chocolat.","Forme 12 boules, laisse 30 minutes au frigo.","Cuis 6 cookies à la fois sur papier cuisson, bien espacés.","Ils sont encore mous à la sortie : laisse-les 10 minutes sur le papier."],t:"Le papier doit être lesté par la pâte, jamais seul dans l'appareil chaud : il peut toucher la résistance."},
+{n:"Gâteau au yaourt",c:"Desserts",ic:"gateau",p:10,sv:8,u:"parts",s:[["MEGAZONE","B",160,35,""]],v:1,i:["125;g;de yaourt nature","200;g;de sucre","3;;œufs","220;g;de farine","100;ml;d'huile neutre","1;sachet;de levure chimique","1;c. à café;de vanille"],e:["Mélange yaourt, sucre et œufs, puis farine et levure, puis huile et vanille.","Verse dans un moule beurré qui tient dans le tiroir, rempli aux deux tiers.","Lance BAKE. Couvre d'aluminium après 20 minutes si le dessus fonce.","Prêt quand la lame ressort sèche."],t:""},
+{n:"Moelleux au chocolat",c:"Desserts",ic:"gateau",p:10,sv:4,s:[["ZONE 1","B",180,9,""]],v:1,i:["120;g;de chocolat noir","80;g;de beurre","2;;œufs","60;g;de sucre","40;g;de farine"],e:["Fais fondre chocolat et beurre. Fouette œufs et sucre, ajoute le chocolat puis la farine.","Remplis 4 ramequins beurrés aux trois quarts.","Cuis : les bords sont pris, le centre tremble encore.","Attends 1 minute, démoule ou sers dans le ramequin."],t:"Le cœur coulant contient de l'œuf peu cuit : prolonge de 3 à 4 minutes pour les jeunes enfants, les femmes enceintes et les personnes fragiles."},
+{n:"Pommes au four caramel",c:"Desserts",ic:"pomme",p:10,sv:4,s:[["ZONE 1","B",160,30,""]],v:1,i:["4;;pommes","30;g;de beurre","3;c. à soupe;de sucre roux","1;c. à café;de cannelle","40;g;de noix hachées"],e:["Évide les pommes sans percer le fond, incise la peau tout autour.","Mélange beurre, sucre, cannelle et noix. Remplis les pommes.","Cuis dans un plat à four jusqu'à ce que la lame entre facilement."],t:""},
+{n:"Chaussons aux pommes",c:"Desserts",ic:"crois",p:15,sv:4,s:[["MEGAZONE","B",180,15,""]],v:1,i:["1;;pâte feuilletée","200;g;de compote épaisse","1;;pomme","1;;jaune d'œuf","1;c. à soupe;de sucre"],e:["Découpe 4 disques. Garnis de compote et de petits dés de pomme.","Humidifie les bords, referme et soude à la fourchette. Perce le dessus.","Dore au jaune d'œuf, sucre légèrement.","Cuis jusqu'à une belle couleur dessus et dessous."],t:""},
+{n:"Granola maison",c:"Desserts",ic:"noix",p:5,sv:8,u:"portions",s:[["MEGAZONE","B",150,14,"s"]],v:1,i:["250;g;de flocons d'avoine","80;g;d'amandes","40;g;de graines de courge","60;ml;de sirop d'érable","40;ml;d'huile neutre","1;pincée;de sel","80;g;de raisins secs"],e:["Mélange tout sauf les raisins.","Étale dans un plat à four bas, remue toutes les 4 minutes.","Laisse refroidir complètement, ajoute les raisins. Se garde 3 semaines en bocal."],t:"Sans plat, les flocons légers s'envolent vers la résistance."},
+{n:"Pain perdu",c:"Desserts",ic:"pain",p:10,sv:2,s:[["ZONE 1","A",180,8,"r"]],v:1,i:["4;tranches;de brioche rassise","2;;œufs","150;ml;de lait","1;c. à soupe;de sucre","1;c. à café;de cannelle","20;g;de beurre fondu"],e:["Fouette œufs, lait, sucre et cannelle. Trempe la brioche 20 secondes par face, égoutte.","Beurre la grille, dépose les tranches.","Retourne à mi-cuisson. Sers avec des fruits."],t:""}
+];
+
+/* ICÔNES 48x48 */
+const G=(c,d,x='')=>`<path fill="${c}" d="${d}" ${x}/>`,L=(c,d,w=2)=>`<path fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" d="${d}"/>`,O=(c,x,y,r,q)=>`<ellipse fill="${c}" cx="${x}" cy="${y}" rx="${r}" ry="${q||r}"/>`;
+const NUG=G('#d98524','M8 27C5 17 13 9 22 11c8-5 19 1 19 11 3 9-5 16-13 14C19 41 10 37 8 27Z')+G('#f2ae45','M11 25c-1-8 6-13 12-10 7-4 15 1 15 8-6-5-10-1-15-1-6 0-8 0-12 3Z')+O('#b5651a',19,28,1.6)+O('#b5651a',29,30,1.6)+O('#b5651a',31,21,1.4);
+const IC={
+frite:L('#e0a11b','M14 6l3 26M23 4l1 28M33 7l-3 25',6)+L('#ffd75e','M13 7l2 20M22 5l1 20M32 8l-2 18',2)+G('#d92b2b','M8 21c8 6 24 6 32 0l-4 22H12Z')+G('#b01f22','M29 25c4 0 8-2 11-4l-4 22h-8Z'),
+pdt:G('#c98f45','M7 28C5 16 17 8 28 9c10 1 15 9 13 18-2 10-12 14-20 13C13 39 8 36 7 28Z')+G('#e6b76f','M10 25c1-9 10-14 18-13 6 1 10 4 11 9-7-5-20-4-29 4Z')+O('#94602a',18,29,1.5)+O('#94602a',28,31,1.5)+O('#94602a',32,24,1.3),
+patd:G('#c2543a','M4 25c6-9 14-13 22-13 9 0 15 5 18 13-6 8-12 11-20 11-9 0-15-4-20-11Z')+G('#ef8a4a','M31 14c7 1 11 6 13 11-3 5-7 8-12 10-3-7-4-14-1-21Z')+L('#99392a','M12 24l5 1M19 30l5-1',1.6),
+carotte:G('#f07f23','M12 40C11 32 18 18 28 14c5 0 8 4 7 8C31 32 19 40 12 40Z')+L('#c65c10','M21 28l4 3M25 21l4 4M18 34l3 1',1.8)+L('#3e8b3a','M32 15l2-10M33 15l9-7M34 17l10 0',3.4),
+brocoli:G('#8dba56','M20 24h9l3 18H17Z')+O('#2f7d3b',14,20,8)+O('#2f7d3b',34,20,8)+O('#3f9a49',24,14,10)+O('#5cb85f',21,11,4)+O('#4da955',34,17,3.5)+O('#4da955',12,18,3),
+chou:G('#a9c97a','M10 26c0 12 8 16 14 16s14-4 14-16l-14 8Z')+O('#efe6cf',14,20,7)+O('#efe6cf',34,20,7)+O('#fbf5e4',24,16,10)+O('#dccfae',24,27,7)+O('#fff',21,13,3.5),
+chouv:O('#5d9c3f',24,25,17,16)+G('#8cc25f','M10 21c6-10 20-12 27-3-8 0-13 5-14 22C14 38 8 30 10 21Z')+L('#d9eab8','M22 39c0-10 4-17 13-20M21 30l-7-7',1.8),
+vert:G('#3f8f3d','M9 39 31 9c4-4 9 0 7 5L17 42c-4 3-10 1-8-3Z')+G('#7bbf55','M12 37 32 11c2-2 4-1 4 0L15 39Z')+G('#28672f','M31 9c1-4 6-7 9-5s2 8-2 10c-1-3-4-5-7-5Z'),
+poivron:G('#d92b2b','M8 24c0-9 8-12 16-8 8-4 16-1 16 8 0 11-6 19-11 18-2 0-3-2-5-2s-3 2-5 2C14 43 8 35 8 24Z')+G('#f4685a','M12 23c0-5 3-7 6-6-3 5-3 10-2 16-3-2-4-6-4-10Z')+L('#3e8b3a','M24 17c0-5 1-8 5-11',4),
+auberg:G('#4b1f5e','M8 32c0-9 10-9 17-18 4-5 13 1 12 8-2 14-11 21-19 21-6 0-10-5-10-11Z')+G('#7d4696','M12 32c1-5 8-6 13-11 1 5-7 13-13 11Z')+G('#4d9a45','M24 13c3-6 9-6 12-8l4-2-1 6c1 5 0 9-2 13-3-5-8-6-13-9Z'),
+champi:G('#efe0c8','M19 24h10l2 14c0 5-14 5-14 0Z')+G('#a87850','M5 26C5 13 14 7 24 7s19 6 19 19c-6 4-32 4-38 0Z')+G('#c99a6e','M10 21c1-7 7-10 13-10-3 3-6 6-7 11Z'),
+tomate:O('#d92b2b',24,27,17,15)+O('#f4685a',16,23,4,5)+G('#3e8b3a','M24 15l-9-4 6 0 2-6 4 6 7-2-6 6 5 4-8-2-6 4Z'),
+oignon:G('#a5426a','M24 7c1 7 17 9 17 21 0 9-8 13-17 13S7 37 7 28C7 16 23 14 24 7Z')+L('#e3a3bd','M24 15c-6 6-8 16-4 25M24 15c6 6 8 16 4 25',1.8)+L('#c9a45b','M20 42l-2 3M24 42v4M28 42l2 3',1.6),
+mais:G('#f4b81e','M24 4c8 4 10 16 8 32H16C14 20 16 8 24 4Z')+L('#c98a0c','M18 14h12M17 20h14M17 26h14M17 32h14M24 6v29',1.4)+G('#5b9f3f','M8 20c8 2 14 12 15 24C13 42 8 32 8 20ZM40 20c-8 2-14 12-15 24 10-2 15-12 15-24Z'),
+courge:G('#e4812c','M17 9c5-3 11-1 12 5 1 5 1 8 6 12 8 8 2 18-11 18S5 33 13 25c5-5 1-12 4-16Z')+G('#f7b063','M18 12c2-1 4 0 4 3 0 8-9 10-8 18-5-6 6-9 4-21Z')+L('#5e7a35','M23 9l1-5',4),
+racine:G('#8f2f55','M8 22c0-7 8-10 16-10s16 3 16 10c0 10-10 13-15 23C21 35 8 32 8 22Z')+G('#c26a8d','M12 21c1-4 5-6 9-6-3 4-3 8-2 14-4-2-7-4-7-8Z')+L('#3e8b3a','M22 12 16 3M24 12V2M26 12l7-8',3),
+pois:[[14,16],[26,13],[36,21],[20,26],[32,32],[13,34],[24,39]].map(p=>O('#d9a650',p[0],p[1],6)+O('#f0cb85',p[0]-2,p[1]-2,2)).join(''),
+feuille:G('#3e8b3a','M8 40C4 20 18 6 42 6c0 24-14 36-34 34Z')+L('#a9d58a','M6 43C14 30 22 22 34 13M18 29v-9M24 23l9 1M15 33l10 1',1.8),
+cube:G('#e9cf9d','M24 7 41 15v18L24 42 7 33V15Z')+G('#f8e8c6','M24 7 41 15 24 23 7 15Z')+G('#cda667','M24 23 41 15v18L24 42Z'),
+pilon:G('#fff2dc','M29 28l8 8c4-2 7 2 4 4 1 4-3 5-5 2l-9-9Z')+G('#b8621f','M9 9c8-7 21-3 24 8 2 8 0 13-3 16-4 2-10 1-16-3C4 24 3 14 9 9Z')+G('#e2964a','M11 13c5-6 13-4 17 1-8-1-13 3-16 10-3-4-4-8-1-11Z'),
+aile:G('#b8621f','M5 14c3-6 12-5 15 2 2 5 5 6 10 4 8-3 15 3 13 11-1 5-6 8-10 5-3-2-7-1-11-1C10 35 2 23 5 14Z')+G('#e2964a','M9 15c3-3 7 0 8 4 2 6 9 8 14 5-3 5-10 7-15 4-5-2-9-9-7-13Z'),
+blanc:G('#cf8a3c','M7 25C9 13 22 7 33 11c10 4 11 15 4 22-7 6-13 8-21 7C9 39 6 33 7 25Z')+G('#edbd78','M11 24c3-9 13-13 21-10 3 1 5 3 6 6-9-3-19 0-27 4Z')+L('#8a4c17','M15 34l6-9M23 35l6-10M31 32l4-8',2.2),
+poulet:G('#b8621f','M6 28c0-11 8-18 19-18 10 0 17 7 17 17 0 7-6 11-18 11S6 35 6 28Z')+G('#e2964a','M10 25c2-8 8-12 15-12 5 0 9 2 11 5-10-2-18 1-26 7Z')+G('#96491a','M24 26c6-5 13-3 14 2 1 4-3 7-8 6s-9-4-6-8Z')+L('#fff2dc','M38 31l6 3',4)+G('#cdd2d6','M4 38h40l-3 4H7Z'),
+broch:L('#9a7a4a','M5 43 43 5',2)+G('#b8621f','M9 32l7-7 7 7-7 7Z')+G('#4d9a45','M18 25l5-5 6 6-5 5Z')+G('#b8621f','M23 18l7-7 7 7-7 7Z')+G('#e2964a','M12 32l4-4 3 1-5 5ZM26 18l4-4 3 1-5 5Z'),
+nugget:NUG,
+boul:O('#a8561d',16,18,10)+O('#a8561d',33,20,10)+O('#c2702b',24,33,10)+O('#e39a4e',13,15,3)+O('#e39a4e',30,17,3)+O('#eeae66',21,30,3),
+steak:G('#8e2a24','M5 22C6 11 17 7 27 9c11 2 18 10 16 19-2 8-10 6-16 9C17 42 4 35 5 22Z')+G('#c75045','M9 22c1-8 10-11 18-9 8 1 13 7 12 13-2 5-8 4-14 6-8 3-17-2-16-10Z')+O('#f8e6d3',17,20,4,3)+L('#7a211d','M24 29l8-10M30 30l6-8',2),
+burger:G('#df9a45','M6 21C6 11 14 7 24 7s18 4 18 14Z')+G('#4d9a45','M4 23h40l-4 5-6-2-6 3-7-3-6 3-7-2Z')+G('#6f3219','M6 28h36v6H6Z')+G('#c97f30','M6 35h36c0 5-3 7-7 7H13c-4 0-7-2-7-7Z')+O('#fbe3b4',18,13,1.5)+O('#fbe3b4',26,12,1.5)+O('#fbe3b4',33,15,1.5),
+cote:G('#f7e9d6','M29 21 40 6c2-3 6 0 4 3 2 2 0 5-3 4l-7 13Z')+G('#a8412f','M5 29c0-9 8-14 16-13s15 5 14 13-9 13-17 13S5 36 5 29Z')+G('#dc7d62','M10 28c1-6 6-8 11-7s9 4 8 8-6 7-10 7-9-3-9-8Z'),
+saucisse:G('#a63f22','M6 20c-3-6 4-10 8-6 6 7 13 9 21 6 6-2 10 5 5 9C27 38 12 33 6 20Z')+G('#d97a4b','M10 17c6 9 17 12 28 7-10 8-25 4-28-7Z')+L('#7a2912','M17 24l3-4M24 29l2-5M32 30l0-5',2),
+bacon:L('#b23a30','M7 14c8-7 10 7 18 0s10 6 17 0',8)+L('#f6c9b4','M7 14c8-7 10 7 18 0s10 6 17 0',2)+L('#b23a30','M7 32c8-7 10 7 18 0s10 6 17 0',8)+L('#f6c9b4','M7 32c8-7 10 7 18 0s10 6 17 0',2),
+roti:G('#8a4120','M5 26C5 17 12 13 22 13h12c6 0 10 5 10 13s-4 13-10 13H18C10 39 5 34 5 26Z')+O('#d9705c',34,26,9,12)+O('#eea08d',34,26,5,8)+L('#f6e2c2','M12 15v22M19 13v26',1.8),
+ribs:G('#9c4322','M6 14h36c3 6 3 14 0 20H6c-3-6-3-14 0-20Z')+L('#f8e8d2','M11 8v32M20 8v32M29 8v32M38 8v32',4)+L('#7c2f14','M15 15v18M25 15v18M34 15v18',2.4),
+saumon:G('#ee7a55','M5 18c12-8 26-8 38 0l-3 17c-10 5-22 5-32 0Z')+L('#fbc4a9','M14 17c4 6 4 13 1 20M24 14c4 7 4 16 1 24M34 16c3 6 3 13 1 20',2.2)+G('#7b8b98','M8 33c10 5 22 5 32 0l-1 5c-9 4-21 4-30 0Z'),
+filet:G('#d9e3e4','M5 28C9 15 22 9 34 12c8 2 11 8 8 15-4 9-14 11-22 11C11 38 3 35 5 28Z')+G('#fff','M10 25c5-8 15-12 25-10 3 1 4 3 4 5-10-3-20 0-29 5Z')+L('#afc0c4','M15 33c3-4 7-7 12-8M25 34c3-4 7-6 11-7',1.8),
+poisson:G('#6d8ca0','M4 25c8-12 22-13 31-2l9-8c-2 7-2 13 0 20l-9-8C26 38 12 37 4 25Z')+G('#c6d6df','M6 26c9 6 20 7 28 0C26 38 12 37 6 26Z')+O('#16202a',12,23,2)+L('#486579','M20 18c3 4 3 9 0 14',1.8),
+crevette:L('#ee7d5b','M36 12C20 7 8 17 11 28c3 10 17 13 24 6',10)+L('#fbc0a6','M27 8l-2 7M16 13l3 6M9 24l8 0M14 35l5-5M26 39l0-7',1.8)+G('#d3512f','M33 31l10-3-3 6 3 5-10-1Z')+O('#16202a',34,12,1.6)+L('#d3512f','M38 11l7-5M39 14h6',1.6),
+anneau:`<ellipse cx="18" cy="19" rx="10" ry="9" fill="none" stroke="#d98524" stroke-width="7"/><ellipse cx="18" cy="18" rx="10" ry="9" fill="none" stroke="#f2b758" stroke-width="2.4"/><ellipse cx="31" cy="31" rx="10" ry="9" fill="none" stroke="#c8741b" stroke-width="7"/><ellipse cx="31" cy="30" rx="10" ry="9" fill="none" stroke="#f2b758" stroke-width="2.4"/>`,
+oeuf:G('#efc9a0','M24 5c9 0 15 13 15 22 0 10-7 16-15 16S9 37 9 27C9 18 15 5 24 5Z')+G('#fdf0de','M24 12c6 0 10 9 10 15s-4 11-10 11-10-5-10-11 4-15 10-15Z')+O('#f5a81c',24,28,6.5)+O('#ffd267',22,26,2),
+from:G('#dcb968','M4 22v9c0 6 9 10 20 10s20-4 20-10v-9Z')+O('#fbf1d8',24,21,20,11)+G('#ffdf7d','M24 21 41 14c4 5 3 10-3 13-3 3-1 8-5 8s-2-6-9-14Z'),
+fromb:G('#d98524','M6 14 34 6l4 10-28 9Z')+G('#f2b758','M8 15 34 8l1 3L9 18Z')+G('#d98524','M8 31l28-8 5 10-29 9Z')+G('#f2b758','M10 32l26-7 1 3-26 7Z')+G('#fff2c9','M34 6l8 1 1 7-5 2ZM36 23l6 1 2 7-3 2Z'),
+croque:G('#c57d2e','M5 13h38v8H5ZM5 30h38v8H5Z')+G('#eec283','M5 13h38v3H5Z')+G('#e88c8c','M4 24h40v5H4Z')+G('#ffd257','M4 21h40v3l-6 1-3 6-4-6H15l-3 4-3-4-5-1Z'),
+pain:G('#a9641f','M5 32C10 18 24 6 38 7c6 1 6 7 2 12-8 10-17 18-28 21-5 1-8-3-7-8Z')+G('#dd9c4b','M9 30C15 18 26 10 38 11c1 3-1 5-3 8-8 8-15 14-24 16-2-1-3-3-2-5Z')+L('#fbe2b2','M17 23l6 5M24 17l6 5M31 13l4 4',2.6),
+crois:G('#c8741b','M4 34C4 18 14 9 24 9s20 9 20 25c-4 2-8-1-9-6-3-4-7-5-11-5s-8 1-11 5c-1 5-5 8-9 6Z')+L('#f3bf6b','M16 13l4 10M32 13l-4 10M9 20l6 7M39 20l-6 7',2.6),
+pizza:G('#ca8332','M4 13C15 5 33 5 44 13l-3 5C31 12 17 12 7 18Z')+G('#ffcf52','M7 18c10-6 24-6 34 0L24 45Z')+O('#cf3329',18,21,4)+O('#cf3329',30,22,4)+O('#cf3329',24,33,3.6)+G('#3e8b3a','M22 26l4-2-1 4Z'),
+nem:G('#c8741b','M5 31 31 8c5-3 12 3 9 8L16 40C10 44 1 37 5 31Z')+G('#efb157','M8 31 32 11c3-1 5 0 5 2L11 35Z')+O('#fbe5b4',11,35,5,4)+O('#4d9a45',11,35,2.4,2)+L('#a4590f','M22 17l8 9M28 12l7 8',1.6),
+samo:G('#d98524','M24 6 44 40H4Z')+G('#f5bc5f','M24 6 14 40H4Z')+L('#a4590f','M22 22l4 10M30 27l3 8M16 28l1 7',2),
+banane:G('#f4c81e','M10 8c-2 18 10 30 32 27 2 5-3 7-9 8C15 44 3 28 7 9Z')+G('#ffe573','M9 14c1 16 14 25 31 22-18 7-33-6-31-22Z')+G('#6e4d1c','M6 6l5-1 0 5-4 0ZM41 34l4 1-1 4-3 0Z'),
+ananas:G('#e9a520','M12 28c0-8 5-12 12-12s12 4 12 12-5 17-12 17-12-8-12-17Z')+L('#a96d0c','M14 23l18 15M13 31l14 12M20 17l15 13M34 23 16 38M35 31 21 43M28 17 13 30',1.4)+G('#3e8b3a','M24 17c-8-4-9-8-9-13 4 2 6 4 7 7 0-5 1-7 2-10 2 3 3 5 3 10 1-3 3-5 7-7 0 5-2 9-10 13Z'),
+pomme:G('#cf2f2f','M24 15c7-5 18-1 18 11 0 9-7 18-12 18-3 0-4-1-6-1s-3 1-6 1C13 44 6 35 6 26 6 14 17 10 24 15Z')+G('#f2675c','M10 25c0-6 4-9 8-9-3 5-4 10-3 17-3-2-5-5-5-8Z')+L('#6e4d1c','M24 15c0-4 1-7 3-10',2.6)+G('#5da544','M27 9c3-5 8-6 12-5-1 5-6 8-12 5Z'),
+poire:G('#a9bd3c','M24 8c5 0 7 4 7 9 1 5 9 9 9 17 0 7-8 10-16 10S8 41 8 34c0-8 8-12 9-17 0-5 2-9 7-9Z')+G('#d3e078','M14 32c0-5 6-8 7-15 1 6 0 14-3 22-3-1-4-4-4-7Z')+L('#6e4d1c','M24 9c0-3 1-5 3-7',2.6),
+peche:O('#f08a4b',24,27,18,16)+G('#e4533d','M24 11c12-1 18 7 18 16 0 10-8 16-17 16 6-10 6-22-1-32Z')+G('#ffc58a','M10 25c1-6 5-9 9-10-3 5-4 9-4 14-4 0-5-2-5-4Z')+G('#5da544','M24 12c2-7 9-9 15-7-2 6-8 9-15 7Z'),
+fraise:G('#d92b3a','M8 18c4-7 28-7 32 0 3 9-9 26-16 26S5 27 8 18Z')+[[16,22],[24,21],[32,22],[20,29],[28,29],[24,36]].map(p=>O('#ffd98a',p[0],p[1],1.1,1.7)).join('')+G('#3e8b3a','M24 16l-12 2 5-6-6-4 8 0 5-6 5 6 8 0-6 4 5 6Z'),
+noix:G('#7c4420','M6 28C7 17 16 9 24 7c8 2 17 10 18 21-4 11-32 11-36 0Z')+G('#a9673a','M11 26c1-8 7-13 12-15-3 6-4 12-3 20-5 0-9-2-9-5Z')+G('#e0b98a','M7 30c8 5 26 5 34 0-4 10-30 10-34 0Z'),
+gateau:G('#6b3318','M6 22h36v17c-9 5-27 5-36 0Z')+O('#8e4a25',24,21,18,8)+G('#3c1a0c','M6 21c0 9 4 5 6 9s4-1 7 0 3 5 6 4 3-6 7-5 4 3 6-1 4-3 4-7c-3 7-33 7-36 0Z')+O('#d92b2b',24,16,4)+L('#3e8b3a','M24 12c1-4 3-6 6-7',1.8),
+cookie:O('#c8863c',24,25,19)+O('#e4ac63',22,22,15)+[[17,16],[28,15],[34,25],[23,25],[14,28],[28,35]].map(p=>O('#4a2312',p[0],p[1],3,2.6)).join('')
+};
+IC.rave=IC.racine.replace('#8f2f55','#c9ad78').replace('#c26a8d','#f0ddb0');
+
+</script>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const nrm=s=>s.toLowerCase().replace(/œ/g,'oe').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const slug=s=>nrm(s).replace(/[^a-z0-9]+/g,'-');
+const MODE={A:'AIR FRY',M:'MAX CRISP',R:'ROAST',B:'BAKE',H:'REHEAT',D:'DEHYDRATE',P:'PROVE'};
+const GEST={s:'Secoue le tiroir une ou deux fois',r:'Retourne à mi-cuisson'};
+const FOOD=RAW.trim().split('\n').map(l=>{const a=l.split('|').map(x=>x.trim());return{id:slug(a[0]),n:a[0],c:a[1],ic:a[2],m:a[3],t:+a[4]||240,a:+a[5],b:+a[6],q:a[7],pr:a[8],o:a[9],g:a[10],src:a[11],co:+a[12]||0,tip:a[13]||''}});
+const VAR=new Map(FOOD.map(f=>[f.id,f]));
+ALT.trim().split('\n').forEach(l=>{const a=l.split('|'),f=VAR.get(slug(a[0])),v={...f,id:f.id+'~'+a[1],m:a[1],t:+a[2]||240,a:+a[3],b:+a[4],src:a[5],base:f};f.alt=v;v.alt=f;VAR.set(v.id,v)});
+VAR.forEach(f=>f.n=NOM[f.n]||f.n);
+REC.forEach(r=>r.id=slug(r.n));
+const svg=(k,c='i')=>`<svg class="${c}" viewBox="0 0 48 48" aria-hidden="true">${IC[k]||IC.pdt}</svg>`;
+const CH={up:'<svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7"/></svg>',dn:'<svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg>',x:'<svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg>',h:'<svg viewBox="0 0 24 24"><path d="M12 20C5 15 3 12 3 8.500a4.500 4.500 0 0 1 9-1 4.500 4.500 0 0 1 9 1C21 12 19 15 12 20Z"/></svg>'};
+
+/* état, gardé dans le navigateur */
+const KEY='mon-airfryer-1',DEF={fav:[],my:{},own:[],shop:[],tm:[],fc:'Tous',rc:'Toutes',sort:'fam',z1:'pilons-de-poulet',z2:'potatoes-quartiers-',ct:'200',cm:'40',draft:null};
+const arr=x=>Array.isArray(x)?x:[],num=(x,a,b,d)=>Number.isFinite(+x)?Math.min(b,Math.max(a,+x)):d;
+function clean(d){const s={...DEF};if(!d||typeof d!=='object')return s;
+ for(const k of['fc','rc','sort','z1','z2','ct','cm'])if(typeof d[k]==='string')s[k]=d[k];
+ s.fav=arr(d.fav).filter(x=>typeof x==='string');s.my={};for(const k in d.my||{}){const v=d.my[k];if(v)s.my[k]={t:num(v.t,40,240,180),m:num(v.m,1,720,10)}}
+ s.shop=arr(d.shop).filter(x=>x&&x.n).map(x=>({n:String(x.n).slice(0,200),d:!!x.d}));
+ s.own=arr(d.own).filter(r=>r&&r.n).map(r=>({id:String(r.id||'p-'+Math.random()),n:String(r.n),c:'Mes recettes',ic:'burger',own:1,p:num(r.p,0,999,10),sv:num(r.sv,1,50,2),s:arr(r.s).slice(0,2).map(z=>[String(z[0]),MODE[z[1]]?z[1]:'A',num(z[2],40,240,180),num(z[3],1,720,10),z[4]==='s'?'s':'']),i:arr(r.i).map(String),e:arr(r.e).map(String),t:String(r.t||'')})).filter(r=>r.s.length);
+ s.tm=arr(d.tm).filter(t=>t&&t.end>Date.now()-6e5).map(t=>({id:+t.id,n:String(t.n),end:+t.end,mk:arr(t.mk),quiet:!!t.quiet}));s.draft=d.draft&&typeof d.draft==='object'?d.draft:null;return s}
+let S;try{S=clean(JSON.parse(localStorage.getItem(KEY)))}catch(e){S=clean()}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+let tt;const toast=m=>{const e=$('toast'),d=$('dlg');(d.open?d:document.body).append(e);e.textContent=m;e.hidden=false;clearTimeout(tt);tt=setTimeout(()=>e.hidden=true,2600)};
+
+const dur=m=>m<60?m+' min':Math.floor(m/60)+' h'+(m%60?' '+String(m%60).padStart(2,'0'):'');
+const rng=f=>f.a===f.b?dur(f.a):f.b<120?f.a+' à '+f.b+' min':(f.a/60)+' à '+(f.b/60)+' h';
+const allR=()=>[...S.own,...REC];
+const tot=r=>r.p+Math.max(...r.s.map(z=>z[3]));
+
+/* dessin du tiroir */
+{let h='',x=7;const rnd=()=>(x=x*16807%2147483647)/2147483647;
+ h+='<path fill="#1a121e" d="M22 40h376c10 0 16 7 15 17l-14 143H21L7 57C6 47 12 40 22 40Z"/><path fill="#cfd3d8" d="M0 30h420v16H0Z"/><path fill="#fff" opacity=".7" d="M0 30h420v5H0Z"/><path fill="#3a2f40" d="M28 60h176v140H42ZM216 60h176l-14 140H216Z"/>';
+ for(let i=0;i<54;i++){const a=rnd()*160-80,px=52+rnd()*130,py=78+rnd()*112;h+=`<g transform="translate(${px|0} ${py|0}) rotate(${a|0})"><rect x="-27" y="-5" width="54" height="11" rx="3" fill="#c98410"/><rect x="-27" y="-5" width="54" height="7" rx="3" fill="${['#ffd24d','#ffdf7a','#f7bf35'][i%3]}"/></g>`}
+ const put=(k,a,b,s,r)=>`<svg x="${a}" y="${b}" width="${s}" height="${s}" viewBox="0 0 48 48" overflow="visible"><g transform="rotate(${r} 24 24)">${IC[k]}</g></svg>`;
+ h+=put('saumon',222,62,92,-14)+put('saumon',284,112,96,8)+put('brocoli',316,56,66,14)+put('brocoli',222,134,66,-18)+put('tomate',290,84,34,0)+put('tomate',354,128,32,20);
+ h+='<path fill="#120b15" d="M204 46h12v154h-12Z"/><path fill="#55465c" d="M204 46h3v154h-3Z"/>';$('hero').innerHTML=h}
+
+/* listes */
+let V='aliments',Q='';
+const row=f=>{const m=S.my[f.id];return`<button class="f" data-f="${f.id}">${svg(f.ic)}<span><b>${esc(f.n)}</b><small>${MODE[f.m]}${m?', mon réglage':f.alt?`<br>ou ${MODE[f.alt.m]}, ${rng(f.alt)}`:''}</small></span><span class="v"><b>${m?dur(m.m):rng(f)}</b><small>${m?m.t:f.t} °C</small></span></button>`};
+const card=r=>`<button class="k" data-r="${esc(r.id)}"><span class="p">${svg(r.ic)}</span><span class="d"><b>${esc(r.n)}</b><small>${dur(tot(r))} au total, ${r.s.map(z=>z[2]+' °C').join(' et ')}</small></span></button>`;
+const hit=(s,q)=>q.split(/\s+/).every(w=>s.includes(w.length>4?w.replace(/[sx]$/,''):w));
+const fs=f=>nrm([f.n,f.c,MODE[f.m],f.alt?MODE[f.alt.m]:'',f.pr].join(' ')),rs=r=>nrm([r.n,r.c,...r.i].join(' '));
+function draw(){
+ const F=V==='aliments',R=V==='recettes';$('bar').hidden=$('list').hidden=!(F||R);$('tools').hidden=V!=='outils';$('book').hidden=V!=='carnet';$('sort').hidden=!F;
+ document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+V?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ if(F||R){const cs=F?['Tous','Max Crisp',...new Set(FOOD.map(f=>f.c))]:['Toutes','Rapides',...new Set(REC.map(r=>r.c))],cur=F?S.fc:S.rc;
+  $('q').placeholder=F?'Chercher un aliment':'Chercher un plat ou un ingrédient';
+  $('chips').innerHTML=cs.map(c=>`<button data-c="${esc(c)}" aria-pressed="${c===cur}">${esc(c)}</button>`).join('');
+  const q=nrm(Q.trim());
+  if(F){const mc=S.fc==='Max Crisp'&&!q;let l=(mc?[...VAR.values()].filter(f=>f.m==='M'):FOOD).filter(f=>(q||mc||S.fc==='Tous'||f.c===S.fc)&&hit(fs(f),q));
+   if(S.sort==='vite')l=[...l].sort((a,b)=>a.a-b.a);if(S.sort==='az')l=[...l].sort((a,b)=>a.n.localeCompare(b.n,'fr'));
+   let h=(mc?'<p class="mut" style="padding-top:16px">Chaleur fixe à 240 °C, 30 min maximum. Directement du congélateur, en une seule couche.</p>':'')+(S.sort==='fam'?[...new Set(l.map(f=>f.c))].map(c=>`<h2>${esc(c)}</h2><div class="g">${l.filter(f=>f.c===c).map(row).join('')}</div>`).join(''):`<div class="g">${l.map(row).join('')}</div>`);
+   if(!l.length){const n=allR().filter(r=>hit(rs(r),q)).length;h=`<div class="none"><h2>Aucun aliment pour « ${esc(Q)} »</h2><p class="mut">${n?`${n} recette${n>1?'s':''} en contien${n>1?'nent':'t'}.`:'Essaie un mot plus court, ou pars d\'un aliment de taille voisine.'}</p>${n?'<a href="#recettes"><button class="b" tabindex="-1">Voir les recettes</button></a>':''}</div>`}
+   $('list').innerHTML=h}
+  else{const l=allR().filter(r=>(q||S.rc==='Toutes'||(S.rc==='Rapides'?tot(r)<=25:S.rc==='Végétarien'?r.v||r.c===S.rc:r.c===S.rc))&&hit(rs(r),q));
+   $('list').innerHTML=l.length?`<div class="rc">${l.map(card).join('')}</div>`:`<div class="none"><h2>Aucune recette pour « ${esc(Q)} »</h2><p class="mut">Tu peux écrire la tienne dans le carnet.</p></div>`}}
+ if(V==='carnet')book();if(V==='outils'){duo();conv()}}
+function route(){const v=location.hash.slice(1);if(v!==V&&['aliments','recettes','outils','carnet'].includes(v)){V=v;if($('dlg').open)$('dlg').close();draw();scrollTo(0,0)}else draw()}
+function book(){
+ $('favs').innerHTML=S.fav.map(id=>{const f=VAR.get(id);if(f)return row(f);const r=allR().find(r=>r.id===id);return r?`<button class="f" data-r="${esc(r.id)}">${svg(r.ic)}<span><b>${esc(r.n)}</b><small>Recette</small></span><span class="v"><b>${dur(tot(r))}</b></span></button>`:''}).join('')||'<p class="mut">Touche le cœur sur un aliment ou une recette pour le retrouver ici.</p>';
+ $('shop').innerHTML=S.shop.length?`<ul class="shop">${S.shop.map((x,i)=>`<li><label class="ck"><input type="checkbox" id="sh${i}" data-sh="${i}" ${x.d?'checked':''}>${esc(x.n)}</label><button class="x" data-sx="${i}" aria-label="Retirer ${esc(x.n)}">×</button></li>`).join('')}</ul><div class="btns"><button class="b" data-a="shcopy">Copier la liste</button><button class="b" data-a="shclr">Retirer les articles cochés</button></div>`:'<p class="mut">Ajoute les ingrédients depuis une recette, ou écris un article.</p>';
+ $('own').innerHTML=S.own.map(card).join('')||'<p class="mut">Aucune recette personnelle pour le moment.</p>'}
+
+/* duo */
+const duoF=FOOD.filter(f=>f.m!=='D'&&!/MegaZone uniquement/.test(f.tip));
+const opts=[...new Set(duoF.map(f=>f.c))].map(c=>`<optgroup label="${c}">${duoF.filter(f=>f.c===c).map(f=>`<option value="${f.id}">${esc(f.n)}</option>`).join('')}</optgroup>`).join('');
+for(const z of['z1','z2']){$(z).innerHTML=opts;$(z).value=S[z];if(!$(z).value)$(z).selectedIndex=z==='z1'?40:32;$(z).onchange=e=>{S[z]=e.target.value;save();duo()}}
+const setOf=f=>({t:S.my[f.id]?.t||f.t,m:S.my[f.id]?.m||f.a});
+let DUO;
+function duo(){const pk=[$('z1').value,$('z2').value].map(i=>VAR.get(i)),f=pk.map(f=>f.m==='M'?f.alt:f),mx=pk.some(f=>f.m==='M'),s=f.map(setOf),M=Math.max(s[0].m,s[1].m),same=f[0].m===f[1].m&&s[0].t===s[1].t&&s[0].m===s[1].m,d=Math.abs(s[0].m-s[1].m),w=s[0].m<s[1].m?0:1;DUO={f,s,M};
+ $('duo').innerHTML=`<div class="tl">${f.map((x,i)=>`<div class="row"><i style="width:${s[i].m/M*100}%;opacity:.55"></i><span><span style="position:static;padding:0">${esc(x.n)}</span><span style="position:static;padding:0;white-space:nowrap">${s[i].t} °C, ${dur(s[i].m)}</span></span></div>`).join('')}</div>
+ <ol><li>Zone 1 : molette sur ${MODE[f[0].m]}${f[0].m==='M'?'':', '+s[0].t+' °C'}, ${dur(s[0].m)}.</li>${same?'<li>Appuie sur MATCH : la zone 2 copie les réglages.</li>':`<li>Zone 2 : molette sur ${MODE[f[1].m]}${f[1].m==='M'?'':', '+s[1].t+' °C'}, ${dur(s[1].m)}.</li>${d?'<li>Appuie sur SYNC.</li>':''}`}<li>START.${d?` ${esc(f[w].n)} démarre ${dur(d)} après, tout finit ensemble.`:' Les deux zones finissent ensemble.'}</li></ol>${mx?'<p class="tip" style="margin-top:14px">Réglage donné en AIR FRY : la notice ne prévoit pas SYNC ni MATCH avec MAX CRISP.</p>':''}<div class="btns"><button class="b go" data-a="duo">Lancer le minuteur, ${dur(M)}</button></div>`}
+$('ct').value=S.ct;$('cm').value=S.cm;
+function conv(){const t=+$('ct').value,m=+$('cm').value;S.ct=$('ct').value;S.cm=$('cm').value;save();$('cv').textContent=t>0&&m>0?`${Math.min(210,Math.max(40,Math.round((t-20)/5)*5))} °C, ${dur(Math.max(1,Math.round(m*.8)))}`:'À compléter'}
+$('ct').oninput=$('cm').oninput=conv;
+const tb=(i,a)=>$(i).innerHTML=a.map(r=>`<tr><td>${r[0]}</td><td${r[2]?' style="white-space:normal;font-weight:500;text-align:left"':''}>${r[1]}</td></tr>`).join('');
+tb('core',[['Volaille, farces, restes réchauffés','74 °C'],['Steak haché, boulettes','70 °C'],['Saucisses, chair à saucisse','71 °C'],['Porc entier, avec 3 min de repos','63 °C'],['Poisson','63 °C'],['Bœuf saignant','50 à 52 °C'],['Bœuf à point','55 à 58 °C'],['Bœuf bien cuit','65 °C et plus'],['Agneau rosé','58 à 60 °C']]);
+tb('modes',[['<b>MAX CRISP</b>','Petites quantités de surgelés : frites, potatoes, nuggets. Chaleur fixe à 240 °C, 30 min maximum.',1],['<b>AIR FRY</b>','Le programme par défaut : croustillant avec peu ou pas d\'huile.',1],['<b>ROAST</b>','Viandes à rôtir, légumes fondants.',1],['<b>BAKE</b>','Gâteaux, gratins, pâtisseries.',1],['<b>REHEAT</b>','Restes et pizza de la veille.',1],['<b>DEHYDRATE</b>','Fruits, herbes et viandes séchées, à basse température.',1],['<b>PROVE</b>','Faire lever une pâte.',1]]);
+$('tips').innerHTML=[['Une seule couche','Les aliments empilés cuisent à la vapeur. Il faut que l\'air passe entre eux.'],['Doubler sans rallonger','Ninja indique qu\'en MegaZone, tu doubles la quantité d\'une zone pour le même temps.'],['Sécher avant d\'huiler','L\'eau en surface empêche de dorer. Un coup de papier absorbant suffit.'],['Laisser les grilles en place','Elles laissent circuler l\'air sous les aliments, sauf si la recette dit le contraire.'],['Contrôler au temps minimum','Taille, température de départ et remplissage font varier la cuisson.'],['Papier cuisson toujours lesté','Une feuille vide s\'envole vers la résistance et peut brûler.']].map(t=>`<div><h3>${t[0]}</h3><p class="mut">${t[1]}</p></div>`).join('');
+
+/* fiches */
+let cur=null;
+const head=(o,ic)=>`<div class="hd">${svg(ic)}<h2>${esc(o.n)}</h2><button data-a="fav" aria-pressed="${S.fav.includes(o.id)}" aria-label="Favori">${CH.h}</button><button data-a="close" aria-label="Fermer">${CH.x}</button></div>`;
+const show=h=>{const d=$('dlg');d.innerHTML=h;if(!d.open)d.showModal();d.scrollTop=0};
+const steps=m=>m>=120?30:1;
+function dgt(){const{f,t,m}=cur,my=S.my[f.id];$('dT').textContent=t+'°';$('dM').textContent=m<60?m+' min':dur(m);$('go').textContent='Minuteur '+dur(m);
+ const b=setOf(f);$('keep').hidden=t===b.t&&m===b.m;$('rst').hidden=!my;$('chk').textContent=f.a!==f.b?`Temps conseillé : ${rng(f)}. Contrôle dès ${dur(f.a)}.`:`Temps conseillé : ${rng(f)}.`}
+function openF(id){const f=VAR.get(id);if(!f)return;const s=setOf(f),mg=/MegaZone uniquement/.test(f.tip);cur={k:'f',f,o:f.base||f,t:s.t,m:s.m};
+ const D=[['Quantité',f.q+(mg||f.m==='D'?'':' par zone')],['Préparation',f.pr],['Huile',f.o||'Aucune'],['Geste',GEST[f.g]||'Rien à faire'],['À cœur',f.co?(f.id==='cote-de-boeuf'?f.co+' °C':f.co+' °C minimum'):''],['Source',f.src==='N'?'Notice Ninja AF500EU':'Repère de cuisine, à ajuster']].filter(r=>r[1]);
+ show(head(cur.o,f.ic)+`<div class="bd">${f.alt?`<div class="sw" role="group" aria-label="Programme">${[f,f.alt].sort((a,b)=>a.m<b.m?1:-1).map(x=>`<button data-f="${x.id}" aria-pressed="${x===f}">${MODE[x.m]}<small>${rng(x)}</small></button>`).join('')}</div>`:''}<div class="pn"><div class="z"><span>${mg?'MEGAZONE':'ZONE 1, ZONE 2 ou MEGAZONE'}</span><em>${MODE[f.m]}</em></div><div class="dg"><div><span><b id="dT"></b><small>Température</small></span>${f.m==='M'?'':`<span class="ar"><button data-a="t+" aria-label="Plus chaud">${CH.up}</button><button data-a="t-" aria-label="Moins chaud">${CH.dn}</button></span>`}</div><div><span><b id="dM"></b><small>Durée</small></span><span class="ar"><button data-a="m+" aria-label="Plus long">${CH.up}</button><button data-a="m-" aria-label="Moins long">${CH.dn}</button></span></div></div><p id="chk"></p><div class="btns"><button class="b go" id="go" data-a="go"></button><button class="b" id="keep" data-a="keep">Garder ce réglage</button><button class="b" id="rst" data-a="rst">Réglage d'origine</button></div></div>
+ <dl>${D.map(r=>`<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')}</dl>${f.tip?`<p class="tip">${esc(f.tip)}</p>`:''}${mg||f.m==='D'?'':'<p class="mut">En MegaZone, retire le séparateur : tu peux doubler la quantité pour le même temps.</p>'}</div>`);dgt()}
+const fr=n=>{const r=Math.round(n*4)/4;if(n<10&&Math.abs(r-n)<.02&&r>0){const i=Math.floor(r),q={.25:'¼',.5:'½',.75:'¾'}[r-i]||'';return(i||'')+q||'0'}return n>=20?String(Math.round(n/5)*5):String(Math.round(n*10)/10).replace('.',',')};
+function ing(s,k){const p=s.split(';');if(p.length<3)return s;const n=p[0]==='½'?.5:parseFloat(p[0]);if(!Number.isFinite(n))return s;const v=n*k;if(p[1]==='kg'&&v<1)return Math.round(v*1000)+' g '+p[2];let x=[p[1]==='kg'||v>=1000&&!p[1]?String(Math.round(v*100)/100).replace('.',','):fr(v),p[1],p[2]].filter(Boolean).join(' ');return x}
+const list=()=>cur.r.i.map(s=>ing(s,cur.sv/cur.r.sv));
+function drawIng(){$('svn').textContent=cur.sv+' '+(cur.r.u||(cur.sv>1?'personnes':'personne'));$('ing').innerHTML=list().map((x,i)=>`<li><label class="ck"><input type="checkbox" id="in${i}">${esc(x)}</label></li>`).join('');$('svw').hidden=cur.sv<=cur.r.sv}
+function openR(id){const r=allR().find(r=>r.id===id);if(!r)return;cur={k:'r',r,o:r,sv:r.sv};const two=r.s.length>1;
+ show(head(r,r.ic)+`<div class="bd"><p class="mut">${r.p} min de préparation, ${dur(Math.max(...r.s.map(z=>z[3])))} de cuisson${r.v?', végétarien':''}</p>${r.s.map((z,i)=>`<div class="pn s"><div class="z"><span>${esc(z[0])}</span><em>${MODE[z[1]]}</em></div><div class="dg"><div><b>${z[2]}°</b></div><div><b>${dur(z[3])}</b></div></div>${two?'':`<div class="btns"><button class="b go" data-a="rgo">Minuteur ${dur(z[3])}</button></div>`}</div>`).join('')}${two?`<button class="b go" data-a="rgo">Minuteur ${dur(Math.max(...r.s.map(z=>z[3])))}, avec SYNC</button>`:''}
+ <div><div class="sv"><h3>Ingrédients</h3><div><button data-a="s-" aria-label="Moins">−</button><span id="svn"></span><button data-a="s+" aria-label="Plus">+</button></div></div><ul class="ing" id="ing"></ul><p class="mut" id="svw" style="margin-top:10px">Pour plus de monde, garde une seule couche : utilise la MegaZone ou cuis en deux fournées.</p><div class="btns"><button class="b" data-a="shop">Ajouter à ma liste de courses</button></div></div>
+ <div><h3>Préparation</h3><ol>${r.e.map(e=>`<li><span>${esc(e)}</span></li>`).join('')}</ol></div>${r.t?`<p class="tip">${esc(r.t)}</p>`:''}${r.own?'<div class="btns"><button class="b" data-a="edit">Modifier</button><button class="b" data-a="del">Supprimer</button></div>':''}</div>`);drawIng()}
+function form(r){const d=S.draft||(r?{id:r.id,n:r.n,z:r.s[0][0],m:r.s[0][1],t:r.s[0][2],d:r.s[0][3],p:r.p,sv:r.sv,i:r.i.map(x=>ing(x,1)).join('\n'),e:r.e.join('\n'),o:r.t}:{z:'ZONE 1',m:'A',t:200,d:15,p:10,sv:2});cur={k:'e',id:d.id||null};
+ const o=(l,v)=>l.map(x=>`<option value="${x[0]}" ${x[0]===v?'selected':''}>${x[1]}</option>`).join(''),n=(i,l,a,b,v)=>`<label>${l}<input type="number" inputmode="numeric" id="${i}" min="${a}" max="${b}" value="${esc(v)}" required></label>`;
+ show(`<div class="hd">${svg('burger')}<h2>${d.id?'Modifier la recette':'Nouvelle recette'}</h2><span></span><button data-a="close" aria-label="Fermer">${CH.x}</button></div><form class="bd" id="rf"><label>Nom<input id="r-n" required maxlength="90" value="${esc(d.n)}"></label><div class="two"><label>Zone<select id="r-z">${o(['ZONE 1','ZONE 2','MEGAZONE'].map(x=>[x,x]),d.z)}</select></label><label>Programme<select id="r-m">${o(Object.entries(MODE),d.m)}</select></label>${n('r-t','Température (°C)',40,240,d.t)}${n('r-d','Cuisson (min)',1,720,d.d)}${n('r-p','Préparation (min)',0,600,d.p)}${n('r-sv','Personnes',1,50,d.sv)}</div><label>Ingrédients, un par ligne<textarea id="r-i" rows="5">${esc(d.i)}</textarea></label><label>Étapes, une par ligne<textarea id="r-e" rows="5">${esc(d.e)}</textarea></label><label>Astuce<input id="r-o" value="${esc(d.o)}"></label><button class="b go">Enregistrer</button></form>`);
+ const rd=()=>({id:cur.id,n:$('r-n').value,z:$('r-z').value,m:$('r-m').value,t:$('r-t').value,d:$('r-d').value,p:$('r-p').value,sv:$('r-sv').value,i:$('r-i').value,e:$('r-e').value,o:$('r-o').value}),ln=s=>s.split('\n').map(x=>x.trim()).filter(Boolean);
+ $('rf').oninput=()=>{S.draft=rd();save()};
+ $('rf').onsubmit=e=>{e.preventDefault();const v=rd(),x={id:v.id||'perso-'+Date.now(),n:v.n.trim(),p:v.p,sv:v.sv,s:[[v.z,v.m,v.m==='M'?240:v.t,v.d,'']],i:ln(v.i).map(l=>{const k=l.match(/^(\d+(?:[.,]\d+)?)\s*(kg|g|ml|cl|l)?\s+(.+)$/i);return k?[k[1].replace(',','.'),k[2]||'',k[3].replace(/;/g,',')].join(';'):l.replace(/;/g,',')}),e:ln(v.e),t:v.o};
+  const c=clean({own:[x]}).own[0],k=S.own.findIndex(r=>r.id===c.id);k<0?S.own.unshift(c):S.own[k]=c;S.draft=null;save();draw();openR(c.id);toast('Recette enregistrée')}}
+
+/* minuteurs */
+let ac;const wake=()=>{try{ac=ac||new AudioContext();ac.resume()}catch(e){}};
+function beep(n){try{if(!ac)return;for(let i=0;i<n;i++){const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*.28;o.frequency.value=i%2?1175:880;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.35,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+.22);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.25)}}catch(e){}try{navigator.vibrate?.([200,100,200])}catch(e){}}
+function start(n,min,mk){wake();const now=Date.now();S.tm.push({id:now+Math.random(),n,end:now+min*6e4,mk:mk.filter(x=>x[0]>0&&x[0]<min).map(x=>[now+x[0]*6e4,x[1],0]),quiet:false});save();tick();$('dlg').open&&$('dlg').close();toast('Minuteur lancé. Appuie sur START sur l\'appareil.')}
+const clock=s=>{s=Math.max(0,Math.ceil(s));const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=String(s%60).padStart(2,'0');return h?h+':'+String(m).padStart(2,'0')+':'+x:m+':'+x};
+let sig='';
+function tick(){const now=Date.now();let ring=0;const st=S.tm.map(t=>{const l=(t.end-now)/1000;let msg='',c='';if(l<=0){c='done';msg='C\'est prêt';if(!t.quiet&&l>-60)ring=4}else for(const m of t.mk)if(now>=m[0]&&!m[2]){if(now-m[0]>12e4){m[2]=1;save()}else{c='act';msg=m[1];if(now-m[0]<9e3)ring=Math.max(ring,2)}}return[t,l,c,msg]});
+ const k=st.map(x=>x[0].id+x[2]+x[3]).join();
+ if(k!==sig){sig=k;$('tms').innerHTML=st.map(([t,l,c,msg])=>`<div class="tm ${c}"><b>${clock(l)}</b><span>${esc(t.n)}${msg?'<br><strong>'+esc(msg)+'</strong>':''}</span>${c==='act'?`<button data-tk="${t.id}">Fait</button>`:`<button data-tp="${t.id}" aria-label="Ajouter une minute">+1</button>`}<button data-tx="${t.id}" aria-label="${c==='done'?'Terminer':'Arrêter le minuteur'}">${c==='done'?'OK':'×'}</button></div>`).join('')}
+ else st.forEach((x,i)=>$('tms').children[i].firstChild.textContent=clock(x[1]));
+ if(ring&&Math.floor(now/1000)%2===0)beep(ring)}
+setInterval(tick,1000);document.addEventListener('visibilitychange',tick);
+
+const copy=async(t,ok)=>{try{await navigator.clipboard.writeText(t);toast(ok)}catch(e){toast('Copie refusée par le navigateur')}};
+let sure=0;
+const ACT={close:()=>$('dlg').close(),
+ fav:b=>{const id=cur.o.id,i=S.fav.indexOf(id);i<0?S.fav.push(id):S.fav.splice(i,1);b.setAttribute('aria-pressed',i<0);save()},
+ 't+':()=>{cur.t=Math.min(cur.f.m==='D'?90:210,cur.t+5);dgt()},'t-':()=>{cur.t=Math.max(40,cur.t-5);dgt()},
+ 'm+':()=>{cur.m=Math.min(cur.f.m==='M'?30:720,cur.m+steps(cur.m));dgt()},'m-':()=>{cur.m=Math.max(1,cur.m-steps(cur.m-1));dgt()},
+ keep:()=>{S.my[cur.f.id]={t:cur.t,m:cur.m};save();dgt();toast('Ton réglage est gardé')},
+ rst:()=>{delete S.my[cur.f.id];save();cur.t=cur.f.t;cur.m=cur.f.a;dgt()},
+ go:()=>start(cur.f.n,cur.m,cur.f.g&&cur.m>=5?[[cur.m/2,cur.f.g==='s'?'Secoue le tiroir':'Retourne']]:[]),
+ rgo:()=>{const r=cur.r,M=Math.max(...r.s.map(z=>z[3]));start(r.n,M,r.s.filter(z=>z[4]).map(z=>[M-z[3]/2,(z[4]==='s'?'Secoue':'Retourne')+(r.s.length>1?', '+z[0].toLowerCase():'')]))},
+ duo:()=>{const{f,s,M}=DUO;start(f[0].n+' et '+f[1].n,M,f.map((x,i)=>x.g?[M-s[i].m/2,(x.g==='s'?'Secoue':'Retourne')+', zone '+(i+1)]:[0]))},
+ 's+':()=>{cur.sv=Math.min(48,cur.sv+(cur.r.sv>8?cur.r.sv/2:1));drawIng()},'s-':()=>{cur.sv=Math.max(1,cur.sv-(cur.r.sv>8?cur.r.sv/2:1));drawIng()},
+ shop:()=>{for(const n of list())if(!S.shop.some(x=>x.n===n))S.shop.push({n,d:false});save();toast('Ajouté à ta liste, dans le carnet')},
+ shcopy:()=>copy(S.shop.filter(x=>!x.d).map(x=>'- '+x.n).join('\n'),'Liste copiée'),
+ shclr:()=>{S.shop=S.shop.filter(x=>!x.d);save();book()},
+ edit:()=>{S.draft=null;form(cur.r)},
+ del:b=>{if(sure!==cur.r.id){sure=cur.r.id;b.textContent='Confirmer la suppression';return}sure=0;S.own=S.own.filter(r=>r.id!==cur.r.id);S.fav=S.fav.filter(i=>i!==cur.r.id);save();$('dlg').close();toast('Recette supprimée')}};
+document.addEventListener('click',e=>{const d=$('dlg');if(e.target===d){d.close();return}const b=e.target.closest('button');if(!b)return;const x=b.dataset;
+ if(x.f)openF(x.f);else if(x.r)openR(x.r);else if(x.a)ACT[x.a](b);
+ else if(x.c){V==='aliments'?S.fc=x.c:S.rc=x.c;Q=$('q').value='';save();const l=$('chips').scrollLeft;draw();$('chips').scrollLeft=l;const y=$('list').getBoundingClientRect().top+scrollY-$('bar').offsetHeight;if(scrollY>y)scrollTo(0,y)}
+ else if(x.sx){S.shop.splice(+x.sx,1);save();book()}
+ else if(x.tx){S.tm=S.tm.filter(t=>t.id!=x.tx);save();tick()}
+ else if(x.tp){wake();const t=S.tm.find(t=>t.id==x.tp);t.end=Math.max(Date.now(),t.end)+6e4;save();sig='';tick()}
+ else if(x.tk){for(const m of S.tm.find(t=>t.id==x.tk).mk)if(Date.now()>=m[0])m[2]=1;save();tick()}});
+document.addEventListener('change',e=>{const i=e.target.dataset.sh;if(i!=null){S.shop[+i].d=e.target.checked;save()}});
+$('dlg').addEventListener('close',()=>{document.body.append($('toast'));cur=null;draw()});
+$('q').oninput=e=>{Q=e.target.value;draw()};$('sort').value=S.sort;$('sort').onchange=e=>{S.sort=e.target.value;save();draw()};
+$('sf').onsubmit=e=>{e.preventDefault();const n=$('si').value.trim();if(n){S.shop.push({n,d:false});$('si').value='';save();book()}};
+$('new').onclick=()=>form();
+$('bc').onclick=()=>{const t=JSON.stringify({...S,tm:[],draft:null});$('bk').value=t;copy(t,'Sauvegarde copiée')};
+$('br').onclick=()=>{try{const d=JSON.parse($('bk').value);if(!d||!Array.isArray(d.fav)||!Array.isArray(d.own))throw 0;const tm=S.tm;S=clean(d);S.tm=tm;save();$('bk').value='';draw();toast('Sauvegarde restaurée')}catch(e){toast('Ce texte n\'est pas une sauvegarde valide')}};
+addEventListener('hashchange',route);V='';route();if(!V){V='aliments';draw()}tick();
+
+if('serviceWorker'in navigator&&/^http/.test(location.href))navigator.serviceWorker.register('sw.js').catch(()=>{});
+/* installation : seulement hors du cadre de claude.ai */
+let framed=true;try{framed=self!==top}catch(e){}
+if(!framed&&!matchMedia('(display-mode:standalone)').matches){let ev;
+ $('inst').hidden=false;addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e});addEventListener('appinstalled',()=>$('inst').hidden=true);
+ $('inst').onclick=()=>{if(ev){ev.prompt();ev=null}else toast(/^http/.test(location.href)?'Menu ⋮ du navigateur, puis « Ajouter à l\'écran d\'accueil »':'Pour l\'installer, ouvre le fichier depuis une adresse https, par exemple GitHub Pages')}}
+}
+</script></body></html>
